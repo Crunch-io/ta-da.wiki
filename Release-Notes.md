@@ -7,6 +7,8 @@
 - Likewise, you can change the rollup of datetime variables in a table.
 - A plethora of cross-browser issues were addressed by contributor @markrian. We are grateful.
 - The variables catalog now contains the information you need to make a typical (‘rolled up’) query for datetime variables.
+- Various improvements to icons and dropdown menus
+- Search is now much more visible and obvious.
 - Streaming clients now receive emails when contents contain errors, so they can put away their :crystal_ball:
 - Fixed: if the order of subvariables was changed, appending data afterward resulted in a ‘conflict’. Now, it appends (and in the correct order)
 - Fixed: making and reverting savepoints caused a gateway timeout. No more!
@@ -20,6 +22,31 @@
 - **labs** users can now create *tab books* by right-clicking “Export” in “multitable” view. A tab book is an excel workbook with one sheet per variable crossed by the columns defined in the given multitable.
 - Streaming data can now be sent keyed by variable alias, not variable id.
 - Better monitoring for the email service and for the multiple database servers.
+- Speed gains on several very common database requests.
+- Improved dataset load time with multiple database servers.
+- Increase reliability of large import and append jobs.
 - Fixed: left-clicking to export a single multitable sometimes didn’t do anything (failed silently). Now it exports.
 - Fixed: refreshing variable cards when the exclusion filter was changed.
 - Fixed: "too much data" error when attempting to merge a fork. The amount of data is now just right.
+- Fixed: deck exporting didn't give any feedback that it was working and could time out if you clicked it over and over. 
+- Fixed: unbinding and rebinding multiple response variables could fail if multiple categories had been indicated as "selected"
+
+### 2.23.130 (2016-03-09)
+
+- On-the-fly filtering!
+- When exporting saved analyses that have ad-hoc filters, now we include a description of the filter.
+- Performance improvement in dataset appending
+- Performance gain in editing categories in array variables.
+- Various issues to support third-party UIs
+- Fixed: dataset list could look odd if the names of dataset owners were long. Now you can have as long of a name as you want.
+- Fixed: when dragging a variable from the sidebar onto a variable card, if the card were short, the drop zone could get cut off.
+- Fixed: odd case of SPSS dataset export failing with some combination of public and personal variables.
+- Fixed: reordering array subvariables didn't persist the next time the dataset was loaded. Oops. Now it does.
+- Fixed: API changes had broken the Pandas dataframe export in pycrunch.
+- Fixed: another issue in merging forks
+- Fixed: better validation and feedback when PATCHing the dataset catalog
+- Fixed: an issue that caused delays in loading datasets when multiple database servers were deployed. Now they don't fight with each other.
+
+### 2.23.115 (2016-03-01)
+
+-
