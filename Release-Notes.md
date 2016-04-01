@@ -11,6 +11,8 @@
 - The `/table/` endpoint not only respects limits and offsets, it requires them, so you don’t accidentally download GB of data.
 - Fixed: restoring a past version could leave a lingering multitable definition from the future. No more.
 
+### 2.24.35 (2016-03-30)
+
 - Variable entity requests (a very common request, as it happens) are considerably faster.
 - Tab books no longer include hidden variables; instead, they just have the variables that you can see and probably expected them to contain.
 - The [`/table/` api endpoint](http://docs.crunch.io/#table) now looks more like its dataset-level peers with filters, and will respect offsets and limits. 
