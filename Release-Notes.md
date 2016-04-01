@@ -1,4 +1,15 @@
-### 2.24.35 (2016-03-30)
+### 2.24.45 (2016-03-31)
+
+- A major-version upgrade to a piece of our architecture, and some configuration changes, bring greatly enhanced reliability.
+- Hidden variables are hidden from search now too, so will not appear as unclickable results in the list.
+- Tab book export is more accessible in multitable view: now just a menu under “Export” with no right-clicking.
+- Fixed: Once-confusing “percentage direction” settings with categorical arrays no longer invite confusion.
+- Fixed: Restoring a version is much faster.
+- Better streaming data error reporting is better.
+- Fixed: Invalid data streams with duplicate aliases is now actually rejected as invalid.
+- Fixed: sometimes search failures were reported to users, rather than to us. We can help!
+- The `/table/` endpoint not only respects limits and offsets, it requires them, so you don’t accidentally download GB of data.
+- Fixed: restoring a past version could leave a lingering multitable definition from the future. No more.
 
 - Variable entity requests (a very common request, as it happens) are considerably faster.
 - Tab books no longer include hidden variables; instead, they just have the variables that you can see and probably expected them to contain.
