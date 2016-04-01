@@ -6,7 +6,7 @@
 - Fixed: Once-confusing “percentage direction” settings with categorical arrays no longer invite confusion.
 - Fixed: Restoring a version is much faster.
 - Better streaming data error reporting is better.
-- Fixed: Invalid data streams with duplicate aliases is now actually rejected as invalid.
+- Fixed: Invalid data streams with duplicate aliases are now actually rejected as invalid.
 - Fixed: sometimes search failures were reported to users, rather than to us. We can help!
 - The `/table/` endpoint not only respects limits and offsets, it requires them, so you don’t accidentally download GB of data.
 - Fixed: restoring a past version could leave a lingering multitable definition from the future. No more.
