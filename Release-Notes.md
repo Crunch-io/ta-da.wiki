@@ -1,7 +1,7 @@
 ### 2.24.35 (2016-03-30)
 
 - Variable entity requests (a very common request, as it happens) are considerably faster.
-- Tab books no longer include hidden variables; instead, they just have the variables that you can see and quite reasonably expecting them to contain.
+- Tab books no longer include hidden variables; instead, they just have the variables that you can see and probably expected them to contain.
 - The [`/table/` api endpoint](http://docs.crunch.io/#table) now looks more like its dataset-level peers with filters, and will respect offsets and limits. 
 - Fixed: making a large change to a variable, such as reordering and renaming thousands of categories, failed with an :hourglass:. Now changes are applied.
 - Fixed: Deleting a dataset entity caused a gateway timeout. Now it deletes a dataset. :put_litter_in_its_place: 
