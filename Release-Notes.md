@@ -1,3 +1,20 @@
+### 2.24.55 (2016-04-05)
+
+- The web application can no longer be hoisted by its own petard (query cache).
+- If a dataset has an incorrect `order`, the web client would simply say that things couldn’t be loaded. It now gives a more informative message on the off chance that you can fix the order by other means.
+- A new progress module consumes data from the [progress endpoint](http://docs.crunch.io/#progress), used in the context of tab books.
+- A considerable efficiency improvement on some frequently accessed endpoints including `datasets`, `variables`, and `users`.
+- We optimized storage and culling of exported stuff like spss, csv, and tab books.
+- *Labs* users can now organize datasets by the time they last accessed it. Accessing a dataset is recorded by making an empty POST to `datasets/{id}/visit/` (only the web client currently records access).
+- Fixed: Date/time encoding could have an incorrect time zone.
+- Fixed: When adding categories to the ‘new categorical variable’ builder, you could add more categories than the screen could hold; now you can scroll to actually see them.
+- Fixed: Multiple response and categorical array variables in the same ‘new categorical variable’ builder no longer report incorrect summary numbers.
+- Fixed: Excel export with categorical arrays didn’t respect the (implicit) row-based percentage direction setting. Now they are the same as what is shown in the application.
+- Fixed: profiles.crunch.io no longer redirects elsewhere.
+- 
+
+
+
 ### 2.24.45 (2016-03-31)
 
 - A major-version upgrade to a piece of our architecture, and some configuration changes, bring greatly enhanced reliability.
