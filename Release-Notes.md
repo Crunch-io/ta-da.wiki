@@ -11,9 +11,7 @@
 - Fixed: Multiple response and categorical array variables in the same ‘new categorical variable’ builder no longer report incorrect summary numbers.
 - Fixed: Excel export with categorical arrays didn’t respect the (implicit) row-based percentage direction setting. Now they are the same as what is shown in the application.
 - Fixed: profiles.crunch.io no longer redirects elsewhere.
-- 
-
-
+ 
 
 ### 2.24.45 (2016-03-31)
 
