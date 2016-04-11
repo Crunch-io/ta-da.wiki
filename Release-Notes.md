@@ -1,4 +1,4 @@
-### 2.25.2
+### 2.25.2 (2016-04-11)
 
 - Fixed: Search indexing failed with ‘joined’ datasets.
 - Fixed: Exporting the deck of a dataset with a dot in its name had no file type and could try to open with not-a-spreadsheet application. Now the file name always ends in `.xlsx` and the type is set explicitly.
