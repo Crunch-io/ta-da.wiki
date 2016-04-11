@@ -1,3 +1,14 @@
+### 2.25.2
+
+- Fixed: Search indexing failed with ‘joined’ datasets.
+- Fixed: Exporting the deck of a dataset with a dot in its name had no file type and could try to open with not-a-spreadsheet application. Now the file name always ends in `.xlsx` and the type is set explicitly.
+
+### 22.25.0 (2016-04-11)
+
+- :mega: A significant rearrangement of data storage promises much better performance for some common requests and actions.
+- The *tab book* feature is now available for everyone, not just labs users.
+- Fixed: doing nothing when clicking on ‘support’ in the app was decidedly unsupportive.
+
 ### 2.24.56 (2016-04-06)
 
 - The web application can no longer be hoisted by its own petard (query cache).
