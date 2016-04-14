@@ -1,3 +1,20 @@
+### 2.25.10 (2016-04-13)
+
+- Speed improvements loading variable order on large new datasets.
+- Future speed improvements: finer logging of where slow requests spend their time. We will find you and make you faster.
+- Improvements to performance measurement instruments at several other points.
+- `/datasets/` was too slow, and is now faster.
+- O hey! so is `/teams/{id}/datasets/`!
+- :hourglass: when reverting is no longer a timeout but now actually a revert.
+- Likewise :hourglass: when saving a version now saves in some cases where it didn’t before.
+- For a small number of users, and for a very tedious set of reasons, it was possible that appending a dataset would say it worked but was lying. This is no longer possible.
+- Fixed: Several containers tried to scroll horizontally in the datasets list and things got chaotic — not as bad as the Republican debates, but out of control.
+- Fixed: Renaming categories in a categorical variable on which derived categorical variables were defined no longer gives a mysterious and highly uninformative error about `categorical categorical scalar categorical categorical`. Instead, it renames the category.
+- Fixed: `discarded` array variables are now discarded (hidden) as our documentation promised. Sorry about that.
+- Fixed: A small issue for non-webkit browsers that prevent correct interpretation of a regular expression.
+- Fixed: An issue involving filter expressions with missing values of numeric variables.
+- Fixed: Numeric summaries that actually had no bounds caused histogram (bin) functions to freak out; now they are reported as bounds for bins (though yes, of course ±∞ means unbounded)
+
 ### 2.25.2 (2016-04-11)
 
 - Fixed: Search indexing failed with ‘joined’ datasets.
