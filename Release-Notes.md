@@ -1,3 +1,14 @@
+### 2.25.15 (2016-04-14)
+
+- Fixed: a critical bug whereby the web client couldn’t load some datasets at all due to an inconsistency that should not have stopped it. Now it powers through.
+
+### 2.25.14 (2016-04-14)
+
+- _labs_ feature ‘Projects’ created new projects from teams but multiplied datasets by all their versions. Just one, please!
+- Fixed: dataset metadata definitions that specified `discarded: true` for categorical array variables didn’t heed that attribute; now arrays can be hidden at import time as documented and as users quite reasonably expected.
+- Fixed: when `bin` functions encountered ∞ it could inadvertently convert it to NaN. ∞ is a number, but a rather tedious one to explain to computers. 🤖
+
+
 ### 2.25.10 (2016-04-13)
 
 - Speed improvements loading variable order on large new datasets.
