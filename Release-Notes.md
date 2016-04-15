@@ -4,29 +4,25 @@
 
 ### 2.25.14 (2016-04-14)
 
-- _labs_ feature ‘Projects’ created new projects from teams but multiplied datasets by all their versions. Just one, please!
-- The dataset [order](http://docs.crunch.io/#order), like the variable order, now follows the Shoji:order specification.
-- :mag_right: better logging and instrumentation for _actions_ that sometimes need help such as appending, forking, and merging.
-- Viewers of a dataset cannot circumvent an [Exclusion](http://support.crunch.io/crunch/crunch_creating-exclusions.html) created by editors.
 - Looking up [team datasets](http://docs.crunch.io/#team-datasets) could be very slow, so we made it faster. :horse_racing:
+- Fixed: Viewers of a dataset cannot circumvent an [Exclusion](http://support.crunch.io/crunch/crunch_creating-exclusions.html) created by editors.
 - Fixed: renaming categories of a variable used as the basis of derived variables could fail with a _categorical_ error of questionable _scalar categorical categorical_ grammaticality; now categories can be renamed.
 - Fixed: dataset metadata definitions that specified `discarded: true` for categorical array variables didn’t heed that attribute; now arrays can be hidden at import time as documented and as users quite reasonably expected.
 - Fixed: when `bin` functions encountered ∞ it could inadvertently convert it to NaN. ∞ is a number, but a rather tedious one to explain to computers. 🤖
+- Fixed: _labs_ feature ‘Projects’ created new projects from teams but multiplied datasets by all their versions. Just one, please!
 
 
 ### 2.25.10 (2016-04-13)
 
-- Speed improvements loading variable order on large new datasets.
-- Future speed improvements: finer logging of where slow requests spend their time. We will find you and make you faster.
-- Improvements to performance measurement instruments at several other points.
-- `/datasets/` was too slow, and is now faster.
-- O hey! so is `/teams/{id}/datasets/`!
+- Speed improvement: loading variable order on large new datasets.
+- Speed improvement: `/datasets/` was too slow, and is now faster.
+- Speed improvement: O hey! so is `/teams/{id}/datasets/`!
 - :hourglass: when reverting is no longer a timeout but now actually a revert.
 - Likewise :hourglass: when saving a version now saves in some cases where it didn’t before.
-- For a small number of users, and for a very tedious set of reasons, it was possible that appending a dataset would say it worked but was lying. This is no longer possible.
+- Future speed improvements: finer logging of where slow requests spend their time. We will find you and make you faster.
+- Fixed: For a small number of users, and for a very tedious set of reasons, it was possible that appending a dataset would say it worked but was lying. This is no longer possible.
 - Fixed: Several containers tried to scroll horizontally in the datasets list and things got chaotic — not as bad as the Republican debates, but out of control.
 - Fixed: Renaming categories in a categorical variable on which derived categorical variables were defined no longer gives a mysterious and highly uninformative error about `categorical categorical scalar categorical categorical`. Instead, it renames the category.
-- Fixed: `discarded` array variables are now discarded (hidden) as our documentation promised. Sorry about that.
 - Fixed: A small issue for non-webkit browsers that prevent correct interpretation of a regular expression.
 - Fixed: An issue involving filter expressions with missing values of numeric variables.
 - Fixed: Numeric summaries that actually had no bounds caused histogram (bin) functions to freak out; now they are reported as bounds for bins (though yes, of course ±∞ means unbounded)
@@ -44,12 +40,12 @@
 
 ### 2.24.56 (2016-04-06)
 
-- The web application can no longer be hoisted by its own petard (query cache).
 - If a dataset has an incorrect `order`, the web client would simply say that things couldn’t be loaded. It now gives a more informative message on the off chance that you can fix the order by other means.
 - A new progress module consumes data from the [progress endpoint](http://docs.crunch.io/#progress), used in the context of tab books.
 - A considerable efficiency improvement on some frequently accessed endpoints including `datasets`, `variables`, and `users`.
 - We optimized storage and culling of exported stuff like spss, csv, and tab books.
 - *Labs* users can now organize datasets by the time they last accessed it. Accessing a dataset is recorded by making an empty POST to `datasets/{id}/visit/` (only the web client currently records access).
+- Fixed: The web application can no longer be hoisted by its own petard (query cache).
 - Fixed: When combining responses, we now offer a more helpful message that all combinations must contain responses.
 - Fixed: Date/time encoding could have an incorrect time zone.
 - Fixed: When adding categories to the ‘new categorical variable’ builder, you could add more categories than the screen could hold; now you can scroll to actually see them.
@@ -61,8 +57,8 @@
 ### 2.24.45 (2016-03-31)
 
 - A major-version upgrade to a piece of our architecture, and some configuration changes, bring greatly enhanced reliability.
-- Hidden variables are hidden from search now too, so will not appear as unclickable results in the list.
 - Tab book export is more accessible in multitable view: now just a menu under “Export” with no right-clicking.
+- Fixed: Hidden variables are hidden from search now too, so will not appear as unclickable results in the list.
 - Fixed: Once-confusing “percentage direction” settings with categorical arrays no longer invite confusion.
 - Fixed: Restoring a version is much faster.
 - Better streaming data error reporting is better.
@@ -73,7 +69,7 @@
 
 ### 2.24.35 (2016-03-30)
 
-- Variable entity requests (a very common request, as it happens) are considerably faster.
+- Speed improvement: Variable entity requests (a very common request, as it happens) are considerably faster.
 - Tab books no longer include hidden variables; instead, they just have the variables that you can see and probably expected them to contain.
 - The [`/table/` api endpoint](http://docs.crunch.io/#table) now looks more like its dataset-level peers with filters, and will respect offsets and limits. 
 - Fixed: making a large change to a variable, such as reordering and renaming thousands of categories, failed with an :hourglass:. Now changes are applied.
