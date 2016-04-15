@@ -4,7 +4,7 @@
 
 ### 2.25.14 (2016-04-14)
 
-- Looking up [team datasets](http://docs.crunch.io/#team-datasets) could be very slow, so we made it faster. :horse_racing:
+- Speed improvement: Looking up [team datasets](http://docs.crunch.io/#team-datasets) could be very slow, so we made it faster. :horse_racing:
 - Fixed: Viewers of a dataset cannot circumvent an [Exclusion](http://support.crunch.io/crunch/crunch_creating-exclusions.html) created by editors.
 - Fixed: renaming categories of a variable used as the basis of derived variables could fail with a _categorical_ error of questionable _scalar categorical categorical_ grammaticality; now categories can be renamed.
 - Fixed: dataset metadata definitions that specified `discarded: true` for categorical array variables didn’t heed that attribute; now arrays can be hidden at import time as documented and as users quite reasonably expected.
