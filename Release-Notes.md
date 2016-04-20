@@ -1,3 +1,16 @@
+### 2.25.26 (2016-04-19)
+
+- The search box (for variables, datasets, all the things) is now more consistently available when it makes sense to search, and hidden when search wouldn’t be as useful. 
+- A new parameter `limit=0` for the [`table`](http://docs.crunch.io/#table) endpoint provides basic column metadata faster than any other resource. 
+- The Notebooks feature — a hosted Jupyter application — has updated R and Python packages.
+- Weight variables are easier to manage (select, apply, and unapply) in the web app.
+- Better validation when creating array variables via the api or R.
+- Better validation when creating a dataset with metadata; now only the system can defined system categories.
+- A new `uniform_basis` attribute of [multiple response variables](http://docs.crunch.io/#multiple-response) lets users indicate that subvariables may have different numbers of valid and missing rows.
+- The R package now provides tools to work with DatasetOrders for projects, and improved tools for working with dataset VariableOrders.
+- Fixed: “When I create a new variable and return to my previous view, I should be seeing the new variable.”
+- Fixed: Exclusions neither fork nor merge. Now they do both.
+
 ### 2.25.15 (2016-04-14)
 
 - Fixed: a critical bug whereby the web client couldn’t load some datasets at all due to an inconsistency that should not have stopped it. Now it powers through.
