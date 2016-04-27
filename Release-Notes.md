@@ -1,3 +1,26 @@
+### 2.25.40 (2016-04-26)
+
+- Derived variables in ‘My Variables’ can now be used to create multitables and filters.
+- If an editor unweights or changes to an already-existing weight, other viewers no longer get a notification that the data has changed because it hasn’t.
+- We now accept valid SPSS files with multiple `mrsets` defined that contain the same base variables (because we believe this is ill advised, the base variables are copied for subsequent multiple response or array definitions).
+- In the [variable organizer](http://support.crunch.io/crunch/crunch_organizing-variables.html), now when you ➕ 📁 , you can actually see the 📂 you just added.
+- 
+
+### 2.25.33 (2016-04-22)
+
+- Fixed: a regression in the web app whereby viewers of datasets could not set or change weights in their datasets.
+- CSV export now leaves system-missing cells empty (…having no data), rather than printing `No data`.
+- R users can now [work with hidden variables](https://github.com/Crunch-io/rcrunch/blob/master/tests/testthat/test-hide-variables.R) with greater ease.
+
+### 2.25.31 (2016-04-22)
+
+- Many types of cube queries are now much faster than they were. 🚄 
+- Because 📅 is a useful thing to sort by, all users can now view and sort their datasets by **start date**, **end date**, **created**, **accessed**, and **modified**.
+- Because sometimes exporting data is a useful thing to do, we now provide [csv exports](http://support.crunch.io/crunch/crunch_dataset-properties.html) from dataset properties.
+- The web application no longer makes several requests (especially of a `variable/{id}/`) if it doesn’t need to.
+- Multiple response variables now can indicate that their items (subvariables) may have varying numbers of valid and missing rows.
+- More performance improvements.
+
 ### 2.25.26 (2016-04-19)
 
 - The search box (for variables, datasets, all the things) is now more consistently available when it makes sense to search, and hidden when search wouldn’t be as useful. 
