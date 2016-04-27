@@ -4,7 +4,8 @@
 - If an editor unweights or changes to an already-existing weight, other viewers no longer get a notification that the data has changed because it hasn’t.
 - We now accept valid SPSS files with multiple `mrsets` defined that contain the same base variables (because we believe this is ill advised, the base variables are copied for subsequent multiple response or array definitions).
 - In the [variable organizer](http://support.crunch.io/crunch/crunch_organizing-variables.html), now when you ➕ 📁 , you can actually see the 📂 you just added.
-
+- When [dragging variables on tables and graphs](http://support.crunch.io/crunch/crunch_analyzing-data.html#adding-and-replacing-the-variables-in-the-analysis), the areas you could drag them to could be confusing, and you shouldn’t have to guess what will happen.
+- We made it much faster to get the list of variables when there are lots of them. 🏇 
 
 ### 2.25.33 (2016-04-22)
 
