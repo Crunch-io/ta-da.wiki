@@ -1,9 +1,33 @@
+### 2.25.49 (2016-05-02)
+
+- 🔍 Search results beyond what fit on a page were not being shown.
+- 🔍 When performing a search, result sets could be far too large.
+- 🔍 Now, results themselves are paginated, so return faster; and you can navigate pages of them.
+- 🔍 Search_queries_containing_underscores actually work now!
+- Loading more variable metadata is much faster due to an optimization that recently became obvious.
+- When deploying updates, continue to shrink necessity and duration of downtime as services restart.
+- When creating datasets with a metadata document, we now accept the documented [Shoji:order](http://docs.crunch.io/#order).
+- Also when creating datasets with metadata, we now handle `null` better and strive to provide better information about how we’re validating the input so users can produce correct payloads.
+- Fixed: The 👤 icon in the web app likes to move around sometimes, so we have to find new ways to make it stay put.
+- Fixed: variable properties display with long descriptions didn’t wrap correctly.
+
+
+### 2.25.48 (2016-04-28)
+
+- Querying the dataset’s `state` could be slow sometimes, because it was doing some unnecessary things that it doesn’t do anymore.
+- Relatedly, authorization checks in the server are dramatically faster now.
+- The web app’s datasets list and search entry bar are lined up better now through judicious use of 📏 and 📐.
+- Querying a `cube` of categorical arrays, especially with large datasets and large arrays, is considerably faster.
+- Projects, a view that some users currently have but more will soon, received an update of its sidebar and fancy dynamic… ellipses when names don’t fit.
+- Getting the variables catalog on large datasets took longer than it should. Now, because it is no longer an option to include subvariables in such a request, it is much faster. To get subvariable metadata, use the [`table`](http://docs.crunch.io/#table) endpoint with limit 0.
+- Fixed: When importing a file, storage optimizations were being delayed longer than they should.
+
 ### 2.25.40 (2016-04-26)
 
 - Derived variables in ‘My Variables’ can now be used to create multitables and filters.
 - If an editor unweights or changes to an already-existing weight, other viewers no longer get a notification that the data has changed because it hasn’t.
 - We now accept valid SPSS files with multiple `mrsets` defined that contain the same base variables (because we believe this is ill advised, the base variables are copied for subsequent multiple response or array definitions).
-- In the [variable organizer](http://support.crunch.io/crunch/crunch_organizing-variables.html), now when you ➕ 📁 , you can actually see the 📂 you just added.
+- In the [variable organizer](http://support.crunch.io/crunch/crunch_organizing-variables.html), now when you add a folder (➕📁), you can actually see the 📂New Folder you just added.
 - When [dragging variables on tables and graphs](http://support.crunch.io/crunch/crunch_analyzing-data.html#adding-and-replacing-the-variables-in-the-analysis), the areas you could drag them to could be confusing, and you shouldn’t have to guess what will happen.
 - We made it much faster to get the list of variables when there are lots of them. 🏇 
 
