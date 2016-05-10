@@ -1,7 +1,7 @@
 ### 2.25.76 (2016-05-09)
 
 - Large array or multiple-response variables could be slow retrieving their `subvariables` catalog, so we made that faster.
-- Restoring a version sometimes timed out, which was a frustrating experience, like a cat knocking over an hourglass 🐈 ⏳. Stretching this analogy, we have moved the hourglass away form the edge of the table [(cat video)](https://www.youtube.com/watch?v=7XyijPE6P6E).
+- Restoring a version sometimes timed out, which was a frustrating experience, like a cat knocking over an hourglass 🐈 ⏳. Stretching this analogy, we have moved the hourglass away from the edge of the table [(cat video)](https://www.youtube.com/watch?v=7XyijPE6P6E).
 - Converting text variables to datetimes is more likely to work (if the values are formatted in the [one true and correct date format](https://xkcd.com/1179/)).
 - Further work on deploying updates seamlessly, further diminishing the need to type the unpleasant word hiccough or even hiccup.
 - Notifications in the web application relating to dataset state changes (such as someone else editing it) have been improved.
