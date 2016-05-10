@@ -1,3 +1,29 @@
+### 2.25.76 (2016-05-09)
+
+- Large array or multiple-response variables could be slow retrieving their `subvariables` catalog, so we made that faster.
+- Restoring a version sometimes timed out, which was a frustrating experience, like a cat knocking over an hourglass 🐈 ⏳. Stretching this analogy, we have moved the hourglass away form the edge of the table. https://www.youtube.com/watch?v=7XyijPE6P6E 
+- Converting text variables to datetimes is more likely to work (if the values are formatted in the [one true and correct date format](https://xkcd.com/1179/)).
+- Further work on deploying updates seamlessly, further diminishing the need to type the unpleasant word hiccough or even hiccup.
+- Notifications in the web application relating to dataset state changes (such as someone else editing it) have been improved.
+- Filters and some other analytic operations involving datetime variables were made faster. 📅 
+- Fixed: saved analyses with means of numeric or scale variables were exporting percentages rather than means.
+
+### 2.25.64 (2016-05-05)
+
+- More validation (and better information about bad requests) is performed when [creating datasets by posting metadata](http://docs.crunch.io/#metadata-document-csv).
+- (Potentially) long-running asynchronous tasks such as export and tab books are now handled better.
+- Dataset sharing can now be revoked by email address (rather than just long cryptic user id).
+- Deleting variables is now faster. 🚮 
+- The datasets catalog could be excessively slow when it was large. Now it is faster.
+- Fixed: CSV exporting.
+
+### 2.25.52 (2016-05-03)
+
+- Some old metadata items were collecting like dust bunnies 🐰. We have tidied them up.
+- Long variable descriptions (often used for survey question wording) looked bad when editing variable properties. They now remain neatly in their box.
+- Deployment was made faster, but may still produce momentary outages or hiccoughs. We are continuing to work on this so we never have to type ‘hiccough’ again.
+- Moving between projects, datasets, and a particular dataset in the web application is smoother. Also, things like variable cards and the variables list in the side bar are refreshed when they should be.
+
 ### 2.25.49 (2016-05-02)
 
 - 🔍 Search results beyond what fit on a page were not being shown.
@@ -9,8 +35,6 @@
 - When creating datasets with a metadata document, we now accept the documented [Shoji:order](http://docs.crunch.io/#order).
 - Also when creating datasets with metadata, we now handle `null` better and strive to provide better information about how we’re validating the input so users can produce correct payloads.
 - Fixed: The 👤 icon in the web app likes to move around sometimes, so we have to find new ways to make it stay put.
-- Fixed: variable properties display with long descriptions didn’t wrap correctly.
-
 
 ### 2.25.48 (2016-04-28)
 
