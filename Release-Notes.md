@@ -13,7 +13,7 @@
 - 🔍 Some things were being indexed for search that led to results showing up when humans didn’t expect them.
 - 🔎 Some different things were not being indexed for search that led to results not showing up when humans reasonably expected them.
 - 🔍 Datasets accessible via team sharing weren’t playing well as a team; we coached them a bit.
-- A brief spike in some response times (about a week) has been corrected.
+- A brief spike (about a week) in some response times over 200ms has been corrected.
 
 ### 2.25.76 (2016-05-09)
 
