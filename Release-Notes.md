@@ -1,3 +1,20 @@
+### 2.26.1 (2016-05-16)
+
+- Minor version bump because of a new way to manage (asynchronous, possibly parallel) ‘tasks’.
+- When viewing a table with a numeric variable (or categorical with [numeric values](http://support.crunch.io/crunch/crunch_variable-properties.html#category-properties)), users can now right-click the variable to use its mean as the cell value in the table — since it’s already there, you said, ¿why not? — so we made that happen.
+- In the ‘Projects’ _labs_ feature, organization of datasets into folders was improved (and [documented](http://docs.crunch.io/#datasets-order)); also, projects’ user membership 👤 and permissions [should be clearer](http://docs.crunch.io/#members).
+- Users can better manage sharing and permission of datasets that pertain to Projects.
+- Fixed: Results in exported tab books exclude rows filtered by dataset-level exclusions.
+- Fixed: Downloading the same tab book again now actually downloads it instead of silently failing.
+- Fixed: Remember 2.25.49, where one icon (👤) looked strange? Then one of their peers felt out of place, so we helped them feel welcomed and lined up too. 
+
+### 2.25.79 (2016-05-12)
+
+- 🔍 Some things were being indexed for search that led to results showing up when humans didn’t expect them.
+- 🔎 Some different things were not being indexed for search that led to results not showing up when humans reasonably expected them.
+- 🔍 Datasets accessible via team sharing weren’t playing well as a team; we coached them a bit.
+- A brief spike in some response times (about a week) has been corrected.
+
 ### 2.25.76 (2016-05-09)
 
 - Large array or multiple-response variables could be slow retrieving their `subvariables` catalog, so we made that faster.
