@@ -1,3 +1,17 @@
+### 2.26.28 (2016-05-24)
+
+- Numeric variables, or categorical ones with numeric values, can now [display their mean](http://support.crunch.io/crunch/crunch_multitables.html#showing-means-in-a-multitable) when they are the row of a multitable.
+
+- Several aspects of [decks](http://docs.crunch.io/#saving-analyses) were updated to behave as clients expect, learning some exciting new verbs like POST and PATCH.
+- Users are now informed if they say something is gzipped and it isn’t. (Before, it was a server error.)
+- _Projects_ can contain datasets that are only visible to editors (we call these “drafts”). The easiest way to toggle this is via R (`is.published(ds) <- TRUE`).
+- A relatively arcane style issue was adjusted so that we believe text appears crisper and cleaner in the web app. As always, we’d love to hear any specific feedback. :art:
+- [Importing](http://docs.crunch.io/#importing-data) and [appending](http://docs.crunch.io/#appending-data) data are now handled differently and more asynchronously in continued effort to fulfill requests in a timely manner.
+- Speaking of importing and appending, sometimes we overzealously saved *lots* of versions. We’ve calmed that down to just the one.
+- Items using a [`progress`](http://docs.crunch.io/#progress) would be “100%” even if they were 100% failed, which was misleading. It is important to acknowledge failure and learn from it, so now progress can help with that (it returns `–1` and status failed).
+- Fixed: The API represented some items as if they were usable HTTP verbs that weren’t. We have helped it with its grammar.
+
+
 ### 2.26.18 (2016-05-21)
 
 - Performance for making tab books, especially for very large datasets, is about 30% faster than before.
