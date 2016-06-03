@@ -1,3 +1,24 @@
+### 2.26.18 (2016-05-21)
+
+- Performance for making tab books, especially for very large datasets, is about 30% faster than before.
+- Search results now consider the variable group from the variable order, so if you label something “demographics” and search “demographics” its variables will show up. Not sure why we didn’t think of that before!
+- The application server is more independent of some of its underlying dependencies and can continue to function and retry if some services are temporarily unavailable.
+- Icons for projects now always have a unique name so if you update it you won’t receive an outdated one from some cache in the cloud. After all, the cloud is just someone else’s computer. ⛅
+- Array or multiple response derivations of combine-categories or shallow copy derivations in the past may not have aligned categories of subvariables correctly. How could we be so silly!
+- SPSS dataset export was dropping string category names if they matched the numeric values (e.g., 1 labeled “1”). Although we think it a bit silly to do such a thing, users’ labels are now exported.
+- Fixed: Closing a list of search results no longer annoyingly re-opens. Instead, it gets the hint to stop searching.
+- Fixed: When the dataset catalog contained a large number of archived datasets, they could be counted as displayed even though they weren’t visible. Ghosts: busted! 🚫👻
+
+
+### 2.26.9 (2016-05-19)
+
+- The web app is now much faster at loading the variable catalog and order, because it no longer fills up the console while doing so. That was helpful, but faster if it just does its work and doesn’t talk about it so much.
+- A new view in the “projects” feature of the app allows project admins to create projects.
+- Fixed: the web app will load even if modules from a manifest can’t be loaded. Features depending on the modules won’t work, obviously, but now the problem is confined to actual dependencies.
+- Fixed: Forked datasets issued a mysterious error about a frame directory when attempting to save a version. They haven’t been framed, and now versions are saved correctly.
+- Fixed: an issue when working with datetime and categorical variables together could report an internal server error instead of a more helpful error telling a user how to correct their request.
+
+
 ### 2.26.1 (2016-05-16)
 
 - Minor version bump because of a new way to manage (asynchronous, possibly parallel) ‘tasks’.
