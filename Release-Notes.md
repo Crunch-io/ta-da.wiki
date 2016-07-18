@@ -1,3 +1,155 @@
+### 2.27.23 (2016-07-15)
+
+- Sometimes when merging a fork, the replay of actions failed for obscure reasons. We have cast some light upon those reasons.
+- R users now have more tools for comparing existing and incoming datasets they intend to append.
+- Fixed: References to the catalogs of datasets now are actually the right catalog (personal or project).
+- Fixed: When downloading the same tabbook a second or third time, the file could not be opened. Now it can again.
+- Fixed: The weight builder in the web app now consistently shows and expects values as percentages, not proportions.
+
+### 2.27.17 (2016-07-11)
+
+- The web app can show data using colors on a map. Ask us how! 🌐🌎🌍🌏
+- When organizing variables, you can now hide/unhide a whole group of variables.
+- Now when new users sign in, the app actually redirects to itself instead of only pretending to.
+- Fixed: When importing data and canceling, the app no longer flashes glitchy error things — just cancels as requested.
+- Fixed: The order of units is now correct when selecting a rollup for date/time variables 📆
+
+### 2.27.13 (2016-07-08)
+
+- Developers of web app customizations can now specify their own Google Analytics keys in their app manifests.
+- Users can now report a problem from the web app if that problem occurs when they’re trying to share the dataset with someone.
+- When exporting a dataset, you can now choose how to represent categorical variables, by name or id.
+- Back in 2.26.72, we *strongly encouraged* users to check `progress` instead of the-thing-being-updated. We now follow our own advice in the web app.
+- You can now rename and delete projects in the web app. Also, edit names of datasets that are part of projects.
+- Fixed: Some decks appeared empty because they actually had entries pointing to slides that no longer existed. Now the ghost-slides are invisible again. 👻👻…Or are they?
+- Fixed: You can now revert to a point, do stuff, and erase your stuff by reverting more than once to the same point.
+- Fixed: Searching by project-folder should find datasets in that project/folder.
+- Fixed: Organizing extremely large datasets (changing their `order`) sometimes didn’t work because the payload was too large. Now it works.
+- Fixed: R users could not refresh a dataset after moving it to a project. We have provided datasets with refreshments.
+- Fixed: sometimes appends could fail without any notification. Now both hands are used for clapping in a well populated forest. 👏🌲🌳
+
+### 2.27.0 (2016-07-05)
+
+- The web app now uses AngularJS 1.5! :tada:
+- Also, we turned off its default markup annotations, which makes things slightly faster.
+
+### 2.26.114 (2016-07-02)
+
+- On the api, entities now contain a reference to their parent because some types of entities can have different ones that can’t be inferred from their IRI. In particular, datasets may appear on a user’s personal `/datasets/` catalog, or on the catalog of a project.
+- The alias of a weight variable can now be specified at dataset creation time, if you’re uploading a dataset that already has a weight.
+- The component in the web app for choosing whom to share a dataset with has been upgraded.
+- Hark! We mentioned that there were multiple decks, and now we added documetation about them too.
+- Exporting (to csv or spss) can now be filtered, and limited only to certain variables.
+- Fixed: things could off the screen when creating benchmarks, or category-wise comparisons, in the app.
+
+### 2.26.104 (2016-06-29)
+
+- Requesting team dataset catalogs could be slow because the server was rather frantically making lots more queries internally than it needed to.
+- Progress is more smoothly reported and more informative when appending datasets (it won’t just jump from 0 or 2 to 100 anymore).
+
+### 2.26.97 (2016-06-27)
+
+- Developers of custom web applications can now use fun modern javascript thanks to babeljs. (Crunch frontend developers rejoiced at this :tada:).
+- The API now accepts all streams of data regardless of the *current* editor of the dataset. (Only the current editor can post the streamed rows as a `batch`, however).
+- Now you can filter by range (less than, more than, between) with numeric variables, rather than selecting *all the distinct values in a range*.
+- Fixed: Appending data sometimes didn’t work because the incoming data had very-large text variables. Now those appends work.
+- Fixed: Another time appending data didn’t work because category ids did not match what the system expected.
+
+### 2.26.92 (2016-06-23)
+
+- Project admins can now manage who else can view and edit things in the project (there is now support in the web app for managing project users).
+- The web app now has tools for project admins to edit and manage projects (previously only available via api and R)
+- Fixed: adding a subvariable to an array or multiple response variable would fail if the dataset had a primary key. But… those things… are unrelated.
+- Fixed: the web app sometimes made it seem like a couple of properties could be changed when users could not in fact change them.
+
+
+### 2.26.87 (2016-06-21)
+
+- You can now drag slides around in a deck to change their order.
+- Now when adding users to a project it should be easier to find the right users to add.
+- Fixed: Merging a fork of a dataset, then doing more stuff in the fork and merging again would not reflect the additional stuff. Now it does.
+- Fixed: A truly bizarre bug where if you change the order or categories in a variable, then cancel changes, the “Filter by” dropzone shows up.
+- Fixed: Derived variables in joined datasets didn’t work. Now they do.
+- Fixed: Apparently when new users were invited to a project, they got an email with a silly image attachment rather than a pretty email with the image showing.
+
+### 2.26.79 (2016-06-16)
+
+- The web application now lets you create, delete, and rename different decks for saving analyses.
+- Users can no longer create invalid (undisplayable) variable orders: specifically, objects at the same level of hierarchy (variables or groups within a folder) cannot have the same name. 
+- The web app now persists the view of datasets so you don’t have to remember how you had it sorted when looking for a particular dataset.
+- When sharing a dataset with an individual user, the email they’ll get now has the dataset name in the subject.
+- Fixed: project permissions were not updated correctly when datasets were added to a project.
+
+### 2.26.72 (2016-06-15)
+
+- All users (including those who primarily use OAuth or a single-sign-on provider) can now set a distinct Crunch password, that they can use with applications that don’t use OAuth, such as the R package. To set a password, just go to https://beta.crunch.io/password/reset.
+- The pycrunch library now knows how to check progress via the [progress api](http://docs.crunch.io/#progress) rather than checking status of other things. *Users of pycrunch are strongly encouraged to upgrade it* because checking things other than progress can have unintended side effects, especially on performance.
+- [Support](http://support.crunch.io) now has some videos about making filters.
+- The control for weights in the web app could sometimes blow up if the list of variables was not initialized just so. We’ve made it less fussy.
+- Summaries for *text* variables now show the first few rows of data, rather than the most freqent values.
+- The organization of variables in a dataset can now be customized for each user.
+- Appending data could sometimes fail and still not be very forthcoming about why. We have helped its communication skills even more.
+- Now appending (posting to `batches`) will never time out; it will always return `202` and update about its progress.
+- Requests for dataset entities (a very common thing to want to do) are now faster.
+- Project permissions are now included on the list of projects so users can know whether they can edit things or not.
+- Fixed: adding data by posting to `batches` sometimes claimed that it was not encodable. Everything is encodeable, somehow.
+- Fixed: changing values of rows (inserting by a defined unique primary key) could cause duplicate-aliased columns. As with other times we’ve opened parallel universes, we have sealed this one shut.
+- Fixed: When removing a dataset from a project, the order sometimes still had a reference to the dataset that was no longer actually in the catalog. Now it is removed.
+
+### 2.26.62 (2016-06-09)
+
+- Streamed updates to variables with certain properties could be slow; they are now faster.
+- Changing variable types in the web app now works more better.
+- Teams working on custom web applications can now also customize their feedback reporting through usersnap (the “Report a problem” link).
+- Fixed: The icon to remove a filter sometimes looked wrong. Also the icon to remove a variable in a crosstab. Those are both styled better now.
+- Fixed: if you searched for something while looking at a table or graph, the deck’s save control was on top of the box with search results. It has been put back where it goes.
+
+### 2.26.57 (2016-06-09)
+
+- When datasets were deleted, some tasks still tried in vain to work with them. Those tasks are now deleted too.
+- Reporting of errors is better, so we can respond better.
+- We can now deploy updates to the web application without any possible interruption of service.
+- When appending a dataset, some conditions in array or multiple response variables would prevent the incoming data from being appended. Now we tell you *which* variables are implicated so they can be fixed.
+- The new [batch compare](https://docs.crunch.io/#checking-if-an-append-will-cause-problems) endpoint can help prepare data to be appended to an existing dataset.
+- Fixed: Reverting a dataset could result in a query timeout, leaving users uncertain about the status of their request.
+- Fixed: Tab books made with a multiple-response column variable can, in fact, be exported.
+
+### 2.26.53 (2016-06-07)
+
+- The web app now supports multiple decks, so you can save and delete groups of analyses together.
+- You can now move a dataset to a project by dragging it to the project side bar in the web app.
+- The python interface, [pycrunch](https://github.com/Crunch-io/pycrunch), now requests resources to be compressed (gzipped) by default.
+- Updating datasets by posting to their `stream` endpoint is better and faster.
+- Expressions such as those that define filters no longer need in most cases to include specification of `type` on many of their arguments that the system can be expected to infer.
+- Fixed: converting a variable to a categorical one could result in duplicate category definitions. The evil twin ones are now not created.
+
+
+### 2.26.46 (2016-06-02)
+
+- Cursors when dragging, and the thing being dragged, should look better in the web app.
+- 🔍 When there were large numbers of results, search could be very slow. We’e made it load faster, and also not reöpen if the search was cancelled.
+- The application’s dataset properties view got some cosmetic improvements; and Export Dataset is now its own tab.
+- Fixed: The _labs_ feature of “comparisons” for categories of variables were not being displayed in tables. When we noticed, we restored them.
+- Fixed: When viewing multitables with categorical array variables, changing tabs didn’t update the table. Now it does.
+- Fixed: Single table export of multitables sometimes silently failed; now, it politely downloads.
+
+
+### 2.26.39 (2016-05-31)
+
+- New members without any datasets were welcomed with a rather unwelcoming empty screen. We’ve added some helpful links about getting started.
+- 🔍 Search results ordering is a hard problem, and one we strive to get right — they should make more sense now than they did before.
+- Sometimes deleting a dataset could cause unintended consequences when the search service tried in vain to keep track of it. The process is smoother now.
+- Certain types of errors when appending sources could inform users that they had errors, but they failed to notify our support staff. We have helped them call for help.
+- Fixed: In the web app, it was not possible to edit category names in variable properties for variables created using “New Categorical Variable”. Now you can.
+
+
+### 2.26.33 (2016-05-27)
+
+- When appending datasets, subvariables could be added to the wrong parent array or multiple response variable because they had identical `description`.
+- When an asynchronous task encountered an error, it reported via progress that it was “100% complete” which is true in the sense that it isn’t running anymore and it won’t provide any more progress updates, but not true in the sense that it didn’t finish what it was supposed to do. Now it reports a more useful “–1”.
+- 🔍 Search indexing has been tweaked yet again to deal with dataset and variable names and aliases with underscores and unusual capitalization.
+- In addition to the context menu on a variable in a multitable, you can also drag a variable to use it as a categorical / binned numeric or take the mean of it across the multitable’s columns.
+
 ### 2.26.28 (2016-05-24)
 
 - Numeric variables, or categorical ones with numeric values, can now [display their mean](http://support.crunch.io/crunch/crunch_multitables.html#showing-means-in-a-multitable) when they are the row of a multitable.
