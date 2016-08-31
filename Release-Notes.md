@@ -1,7 +1,92 @@
-### 2.27.23 (2016-07-15)
+### 2.28.22 (2016-08-30)
+
+### 2.28.16 (2016-08-26)
+
+### 2.28.9 (2016-08-24)
+
+- shared deck dropdown problems
+- saved analyses and export with  means of categoricals were broken
+- export tab books subset of variables, filter selector
+- append bugs scalardata entries and dtype
+- merge fails if savepoint times out
+- overlapping buttons in delete user
+- missing data showed as a green bar, confusingly looking full
+
+### 2.28.0 (2016-08-18)
+
+- The datasets list is now retired. It hasn’t yet died, but its replacement — the project browser — has been installed in its place.
+
+### 2.27.79 (2016-08-16)
+
+- The display controls at the bottom of the screen look a little bit nicer.
+- As we prepare to make ‘projects’ the default view for all users, we added a link to help next to ‘New project’ in the app. [Like this❓](http://support.crunch.io/crunch/crunch_project-management.html)
+- Users within an organization with single-sign-on who have never used Crunch before previously had to do an extra, confusing step; now that is automatic. ✨
+- Fixed: a validation bug when creating datasets.
+- Fixed: a merge error for some actions that should have been playable now are.
+
+### 2.27.73 (2016-08-11)
+
+- Display settings and filters are now respected for tab books — some users wanted row-percentaged tab books and multitables; now they can do that.
+- SPSS import will now accept .sav files with a variable and ‘mrset’ having the same name (A unique alias is generated at import), because to crunch, they are both variables.
+- [Categorical arrays](http://support.crunch.io/crunch/crunch_variable-cards.html) now display a range of valid values, because they often vary widely by row.
+- Users can now toggle a deck to ‘public’ to share it with other users of the dataset.
+- The ‘No data’ category can be reordered, so when new categories appear as the result of an append, it can still be presented, helpfully, at the end.
+- In the event that importing a file fails, we now provide a slightly more helpful message in the app.
+
+### 2.27.66 (2016-08-09)
+
+- A new **materialized join** feature allows users to join new columns onto a dataset by a common key. See the crunch R package documentation for more information.
+- Much larger datasets can now be exported to csv/spss. A size limit remains in place for spss .sav downloads, but csv is unrestricted. SPSS exports may be quite slow with many ‘text’ variables.
+- On the API, [decks](http://docs.crunch.io/#decks) now have an `is_public` attribute; public decks can be viewed by any user who can view a dataset (like public filters).
+- When deleting variables, derived variables that depended on the deleted on (suche as combined personal variables) will be ‘integrated’ so they are still available.
+- We documented [notes](http://docs.crunch.io/#entity88) on variables.
+- Fixed: an empty update to a filter no longer throws an error.
+- Fixed: “If you start editing a variable name in the organizer and then end up with the same name, it says it’s invalid”.
+- Fixed: reverting to a version with a different owner could cause datasets in projects to become “lost”. 🗺
+
+### 2.27.55 (2016-08-02)
+
+- Variables now all have a shiny new **Notes** field. Unclear whether it is a “notebook”(📓) or a “notebook with decorative cover”(📔).
+- Users can now choose whether to show these Notes, as well as the variable **Alias** on variable cards in the app. (The setting is at the user level, so applies to all datasets you view.)
+- As mentioned in .46 below, editors can now clash ⚔ among themselves about a bunch of properties. They can access and manipulate most of [Dataset Properties](http://support.crunch.io/crunch/crunch_dataset-properties.html) without unlocking the dataset first. 🔏
+- More information is recorded when merges do not successed, so next time they might.
+- Fixed: appending datasets could fail because of a personal variable name. No more.
+- Fixed: When editing variable names in the organizer, we wrote with invisible pixels.
+
+### 2.27.46 (2016-07-27)
+
+- It is now possible to export (csv or sav) a filtered subset of a dataset — rows or columns.
+- Other applications built on top of Whaam (the Crunch web app) can now use their own Google Analytics tokens in their own modules.
+- Better monitoring of the pesky operations of `merge` and `append` for more successful merges and appends.
+- When appending, private variables in the incoming dataset will not be included.
+- ⚔ Many attributes of a dataset can now be edited without requiring editors to “unlock” a dataset for editing. When editors disagree can resolve their disputes amongst each other.
+- Fixed: several incorreclty positioned items in the app, from navigation arrows to the save-analysis button, have been put back in their places.
+- Also, check marks in variable properties were too big. They have been resized.
+- Fixed: groups full of hidden array and multiple response variables could cause an empty group to appear in the app.
+- Fixed: Text variables full of all the same value (such as empty string) could not be summarized. Now that solitary value is dutifully reported.
+- Fixed: a bug in handling an older format of missing rules for numeric variables that made them not append. Now they append.
+
+### 2.27.34 (2016-07-20)
+
+- Datasets with lots of variables in any group (a very long list in the side bar) should be more pleasant to browse. In particular, more are shown at the outset, and when you click “Show more”, they are appended rather than just showing the next window.
+- Deleting datasets is faster.
+- Fixed: When importing a dataset to a project, it could not be dragged out of the project without refreshing. Now it can. 
+
+### 2.27.31 (2016-07-19)
+
+- You can now show discrete values of numeric variables in multitables.
+- We updated the organization and first page of <http://support.crunch.io>.
+- You can now search for variables by the name of their ‘group’ in the order, shown in the sidebar of the app.
+- Fixed: large categorical arrays could appear to hang the browser when rendering on variable cards. Now they display, and load progressively as you scroll.
+- Fixed: Actions that failed in a forked dataset are not attempted to be replayed when merging that fork.
+- Fixed: Datasets that were in projects could not be shared. Now they can.
+- Fixed: Categories that were obscured by a filter or exclusion filter could be removed; now they cannot.
+
+### 2.27.26 (2016-07-15)
 
 - Sometimes when merging a fork, the replay of actions failed for obscure reasons. We have cast some light upon those reasons.
 - R users now have more tools for comparing existing and incoming datasets they intend to append.
+- The dataset ‘state’ endpoint should be faster, which is good because it is accessed a lot.
 - Fixed: References to the catalogs of datasets now are actually the right catalog (personal or project).
 - Fixed: When downloading the same tabbook a second or third time, the file could not be opened. Now it can again.
 - Fixed: The weight builder in the web app now consistently shows and expects values as percentages, not proportions.
