@@ -1,20 +1,31 @@
 ### 2.28.22 (2016-08-30)
 
+- :earth_asia: :earth_africa: :earth_americas: We are pleased to announce choropleth map support and an API for managing geographic data
+  - Variables for many regions can now be associated with geographic features (geojson/topojson) and used to [plot colored maps in the web app](http://support.crunch.io/crunch/crunch_analyzing-data.html).
+  - To associate a variable with a map, consult the [Geodata API documentation](http://docs.crunch.io/#geodata).
+- The `view` member of variable entities is now more permissive in what it will accept and store, so clients may use it to store information about variables beyond what is usually included in a description or notes.
+- Joining columns from one dataset to another using a common key (exposed as `extendDataset` in R, and aliased to `merge` by courtesy) is now asynchronous with the usual `progress` reporting.
+- Fixed: When appending datasets after deleting a bunch of variables, there could be remnants of the deleted ones where there should not have been, and it could interfere with the append. No more.
+
 ### 2.28.16 (2016-08-26)
+
+- Further safeguards around forking and merging should prevent some types of grafting from preventing merges later on.
+- We are pleased to announce a new edition of [documentation of saved analyses](http://docs.crunch.io/#decks).
+- Fixed: further append difficulties with crytpic errors have not only been decoded, but no longer throw any error.
+- Fixed: An overflow in reporting results when categorical variables included category ids of the highest id as well as system-missing data.
+
 
 ### 2.28.9 (2016-08-24)
 
-- shared deck dropdown problems
-- saved analyses and export with  means of categoricals were broken
-- export tab books subset of variables, filter selector
-- append bugs scalardata entries and dtype
-- merge fails if savepoint times out
-- overlapping buttons in delete user
-- missing data showed as a green bar, confusingly looking full
+- Fixed: merging datasets could could fail before actually getting started, if saving a rollback version timed out. No longer the case.
+- Fixed: appending no longer reports a cryptic error when one or the other dataset had a column that all had a single value.
+- Fixed: multiple response variables that were all missing, when showing empty things, appeared full; we’ve put an end to this illusion.
+- Fixed: shared decks with long names spread themselves out on their menu: they are now more tightly contained.
+- Fixed: When deleting a user account, buttons appeared haphazardly. They, too, are back in their place.
 
 ### 2.28.0 (2016-08-18)
 
-- The datasets list is now retired. It hasn’t yet died, but its replacement — the project browser — has been installed in its place.
+- The datasets list is now retired. It hasn’t yet died, but its replacement — the project browser — has been installed in its place. A reception will be planned to celebrate.
 
 ### 2.27.79 (2016-08-16)
 
