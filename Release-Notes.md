@@ -1,3 +1,132 @@
+### 3.1.84 (2016-10-15)
+### 3.1.68 (2016-10-11)
+
+filters now support grouping
+localized number formatting!
+editing variable categories could 500
+deployment batchstreams
+improvements to streaming instruments
+savepoints via an oplog
+
+
+### 3.1.57 (2016-10-08)
+
+variable.delete could leave some things behind
+creating public widget fails at writing the variables catalog 
+cursor drag thing when dragging datasets
+variable.bind is not replayable
+migrating while appending errors
+insert new subvar fails trying to pad existing rows
+you can relinquish ownership to a project even if not an editor of proj
+move dataset out of project 
+'duplicated' function 
+appending bug in batches align extra base array
+timestamp of saved version
+
+### 3.1.40 (2016-10-04)
+
+copy things between datasets
+really fix broken arrays
+too many requests to feature flag from whaam
+force merge discards savepoints
+whaam import of new dataset should provide savepoint=false
+more deployment love
+pk set on creation
+creating ds with vars with geodata was broken
+sharable links could do the wrong thing in the app
+everyone can see them now
+
+### 3.1.28 (2016-09-30)
+
+this project is not the project you are looking for
+more compare missing rules in append
+update of mr builder design
+graph did not update when clicked tabs
+subvariables through multiple appends
+keyerror during migration
+current editor if owner is a project
+smoother importing of datasets to projects
+append a subset of variables
+errno2 when loading some arrays
+
+### 3.1.18 (2016-09-27)
+
+r methods that worked with old-arrays no longer work so they have been removed
+tools for debugging actions done to variables
+slides with more than one analysis, and manip
+project icons with unsupported file formats
+variable resolver with same id (subvars)
+continued refinement to the CrunchBox sharable results tool
+working with datasets owned by projects oddities
+shared decks with personal filters
+
+### 3.1.8 (2016-09-22)
+
+append autorollback
+dataset import can specify owner
+filter rows when extending dataset
+appending the same dataset multiple times to a target works
+a bug could fail to handle cube data because of some dumb float issue
+appending derived subvars broke
+expose angular module in build system
+export fails if filt/excl not included in 'where'
+streams are batched more often 
+
+### 3.1.0 (2016-09-20)
+
+tab book exporting of arrays with empty subvars
+dedupe, otherwise append missing reasons
+reverting to post-append savepiont reverts batch status
+actions for datasets were not being retrieved correctly
+tools to provide diff 'mr views'
+tools for debugging search when a user says it doesn't work
+precompute combinations of variables for a dataset
+
+### 3.0.8 (2016-09-18)
+
+tools for debugging how appends match variables between datasets
+loading mr subvar analyses
+subvariables in csv export now in correct order
+deleting array variables in organizer left subvariables
+deleting a personal variable could leave its subvars on the order
+trouble editing subvariable names in web app
+subvariables could have categories not in parent; 'each' broke
+append with private variales and an exclusion bug fixed
+totals on num, date, text variable cards was wrong
+
+### 3.0.6 (2016-09-16)
+
+users added to projects where they used to have teams
+further progress on zero-downtime deploys
+ad-hoc filters limit 300
+appending variables array/not ambiguity
+sparse categorical data_as error
+troubleshooting tools for arrays
+
+### 3.0.0 (2016-09-12)
+
+real arrays
+
+### 2.28.35 (2016-09-12)
+
+filter 'view'
+support updated for decks, user settings, and multitable export
+'viewers can export data'
+strange behavior after deleting a variable
+sharable urls/app state
+web app buildable on windows
+improvements to 'dropit' used in the web app
+
+### 2.28.30 (2016-09-07)
+
+'cardinal' categorical casting
+merge force
+apidocs for maps
+variable 'view' validation
+append could resurrect zombie references
+merge: unicode no get
+appends with hidden/personal variables could fail
+
 ### 2.28.22 (2016-08-30)
 
 - :earth_asia: :earth_africa: :earth_americas: We are pleased to announce choropleth map support and an API for managing geographic data
