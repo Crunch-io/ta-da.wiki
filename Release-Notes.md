@@ -67,94 +67,92 @@ everyone can see them now
 
 ### 3.1.28 (2016-09-30)
 
-this project is not the project you are looking for
-more compare missing rules in append
-update of mr builder design
-graph did not update when clicked tabs
-subvariables through multiple appends
-keyerror during migration
-current editor if owner is a project
-smoother importing of datasets to projects
-append a subset of variables
-errno2 when loading some arrays
+- While the api provides several equivalent ways to refer to missing values (specifically: `{function: "==", args: [{variable: id}, {value: 1}]}` and `{value: 1}`), those (totally the same) misisng rules did not like to be combined and append together. Now they append. 
+- In some cases a project could  not be found when it was totally right there. Project invisibility cloaks have been confiscated.
+- Likewise, we have improved the experience surrounding the “current editor” of a dataset when owned by a project, and made it smoother to import a dataset directly to a project.
+- It is now possible to append a subset of variables from one dataset to another (via api; R functions and web app ui to come later).
+- The “build multiple response” part of the web app now looks better, we think.
+- Fixed: in the web app if an array or a third “tabs” variable was present, sometimes graphs did not update when a new tab was selected. They do now. 
+- Fixed: a migration produced a cryptic KeyError. No more.
+- Fixed: a migration produced a cryptic ‘errno2 file not found’ error, also, for files that it either shouldn’t have been looking for or which were not actually missing. 
 
 ### 3.1.18 (2016-09-27)
 
-r methods that worked with old-arrays no longer work so they have been removed
-tools for debugging actions done to variables
-slides with more than one analysis, and manip
-project icons with unsupported file formats
-variable resolver with same id (subvars)
-continued refinement to the CrunchBox sharable results tool
-working with datasets owned by projects oddities
-shared decks with personal filters
+- Removed: R package support for <3.0-style arrays. All datasets are expected to be valid datasets.
+- New tools for debugging actions applied to specific variables.
+- The `slide`/`analysis` api now supports multiple analyses per slide, and the ability to manipulate analyses on slides.
+- Project icons in unsupported file formats failed silently. Now they are rejected. Never fear, though — although .mov remains an invalid file format, animated gifs are supported. Windows paint .bmp files have never been and will never be valid files.
+- Further refinements to the CrunchBox sharable results tool.
+- Fixed: some oddities for editors working with datasets owned by projects.
+- Fixed: Slides on shared decks with analyses referring to personal (non-public) filters failed to load. Now they load.
 
 ### 3.1.8 (2016-09-22)
 
-append autorollback
-dataset import can specify owner
-filter rows when extending dataset
-appending the same dataset multiple times to a target works
-a bug could fail to handle cube data because of some dumb float issue
-appending derived subvars broke
-expose angular module in build system
-export fails if filt/excl not included in 'where'
-streams are batched more often 
+- Now, just like when merging, `append` offers an `autorollback` options which creates a version and restores it in the event of a failure. In general, users are advised to use the default (true).
+- It is now possible to specify an owner preëmptively when creating a dataset.
+- When `extend`ing a dataset, you can now filter the rows on the right-side dataset prior to matching on the key. 
+- Appending the same dataset multiple times to a target works.
+- A bug could fail to handle cube data in the web app because of a silly floating-point error. Even the most elegant of abstractions leaks sometimes.
+- Downstream developers on the web app platform will now find Angular exposed in the module build time, so it can be `require`d at will.
+- Fixed: a bug when appending derived subvariables caused the whole append to fail. Now it derives and appends them.
+- Fixed: failure to export a subset of a dataset when the subset does not include the variable on which a filter or exclusion was based. Now the dataset exports the rows, respecting the filter and not including its variables.
+- Streaming datasets subject to ‘auto-batching’ are ‘batched’ (appended to target datasets) more often than they were before. More is better, right?
 
 ### 3.1.0 (2016-09-20)
 
-tab book exporting of arrays with empty subvars
-dedupe, otherwise append missing reasons
-reverting to post-append savepiont reverts batch status
-actions for datasets were not being retrieved correctly
-tools to provide diff 'mr views'
-tools for debugging search when a user says it doesn't work
-precompute combinations of variables for a dataset
+- New api features to generate summary tables, toplines, and crosstabs of entire datasets.
+- New tools to provide multiple response ‘views’ (mentioned below).
+- New tools to help us respond when users report search not working for them. Search should work.
+- Fixed: some datasets could not export a tab book because they had subvariables with no valid data.
+- Fixed: several types of errors about ‘missing rules’ and ‘missing reasons’ that were difficult for users to manage. Now, under most circumstances, missing rules are combined between datasets when appending.
+- Fixed: reverting to a savepoint following an append left the reverted-out batch in an ambiguous and incorrect state.
 
 ### 3.0.8 (2016-09-18)
 
-tools for debugging how appends match variables between datasets
-loading mr subvar analyses
-subvariables in csv export now in correct order
-deleting array variables in organizer left subvariables
-deleting a personal variable could leave its subvars on the order
-trouble editing subvariable names in web app
-subvariables could have categories not in parent; 'each' broke
-append with private variales and an exclusion bug fixed
-totals on num, date, text variable cards was wrong
+- We added tools to debug how variables (especially array subvariables) are matched when appending.
+- Previously, when loading a saved analysis containing just a subvariable as one of the dimensions, the app tried to load the whole array, which wasn’t the thing that was saved. It now loads the right thing.
+- When deleting arrays in the Organizer of the web app, they ended up leaving bits of goo, er, subvariables, on the dataset. Now they are mopped up.
+- Likewise, when deleting personal array variables could leave goo on the variable order that shouldn’t have been there. It is now squeegeed afterward.
+- Some users had reported trouble editing subvariable names in the app. Subvariables have just as much right to a name change as the rest of us.
+- When appending, some interaction of personal variables and exclusions caused it to not append. Now it appends.
+- Fixed: the totals on text, numeric, and date/time variable cards included the missing values, as if they weren’t missing. The app has received remedial instruction about the meaning of ‘missing’.
 
 ### 3.0.6 (2016-09-16)
 
-users added to projects where they used to have teams
-further progress on zero-downtime deploys
-ad-hoc filters limit 300
-appending variables array/not ambiguity
-sparse categorical data_as error
-troubleshooting tools for arrays
+- Some users who had been members of the (obsolete) `teams` were not added to the right (nonobsolete) `projects`. Now they are.
+- Further steps toward seamless deploys of the work described here, with no interruptions to users.
+- When dragging a variable to the filter-bar, pages of 300 categories/responses at a time are now shown instead of less than that. Happy filtering!
+- When appending variables, users must now resolve any ambiguity about whether variables belong in an array or not. Before, we were trying to be clever and infer intent where none was evident.
+- When appending, some types of data could throw a cryptic `sparse categorical data_as` error. The error will not happen anymore and the data does `as` it should.
+- Some troubleshooting tools for array variables and subvariables, following on the 3.0 release discussed below.
 
 ### 3.0.0 (2016-09-12)
 
-real arrays
+The major version `3.0.0` commemorates a breaking api change with respect to both Categorical Array and Multiple Response variable types. These types share the concept of *subvariables*, which have shared, common metadata. Previously, the array was a virtual type wrapped around first-class subvariables. With 3.0.0, the “parent” array is the first-class member of the dataset, and it defines categories and subreferences for its subvariables.
+
+Subvariables — “Response #1”, `array_sub_1` — had prior to 3.x been represented by `//api/datasets/{dataset_id}/variables/{variable_id}/`. Now, subvariables exist only as subvariables, that is, `//api/datasets/{dataset_id}/variables/{array_id}/subvariables/{subvariable_id}/`.
+
+The change is less breaking than that might suggest. Already, subvariables had not been included on the variables catalog or variable orders. But they had first-class variable ids as if they could be. The 3.0 change formalizes their status as *sub*variables.
+
+The promotion of parent variable definitions will enable “views” of subvariables that would not have been possible without consolidating attributes in the array definitions. For example, it will be possible to query a subset of subvariables, and to define dichotomous (multiple response) selections on different categories, because now the categories of all subvariables will be guaranteed to match in a way that wasn’t enforced before 3.0.
 
 ### 2.28.35 (2016-09-12)
 
-filter 'view'
-support updated for decks, user settings, and multitable export
-'viewers can export data'
-strange behavior after deleting a variable
-sharable urls/app state
-web app buildable on windows
-improvements to 'dropit' used in the web app
+- Like variables, Filters now also support a `view` object.
+- There is now better documentation at <http://support.crunch.io> for decks, user settings (showing aliases and notes), and multitable (tab book) export. 
+- A new setting lets editors permit or forbid viewers of a dataset from exporting it to csv or SPSS.
+- After deleting a variable, the order of variable cards was getting confused as if it was looking for the deleted one. No more.
+- The web app can now be built under windows. Progress?
+- Some periodic maintenance was conducted on the `dropit` component of the web app.
 
 ### 2.28.30 (2016-09-07)
 
-'cardinal' categorical casting
-merge force
-apidocs for maps
-variable 'view' validation
-append could resurrect zombie references
-merge: unicode no get
-appends with hidden/personal variables could fail
+- A new argument to the `merge` api allows users to insist that they know what they are doing and `force` a merge. (Some validation still happens, and you should almost always try to merge with force if a merge fails.)
+- One of the reasons merges failed was a cryptic error about getting unicode. But, we support unicode throughout, so we no longer have a cryptic error about it when we shouldn’t.
+- Documentation for the variable geodata (discussed below) makes it easy to associate with variables at creation time or afterward. There are not yet R helper functions to post :map: things yet.
+- Other parts of variables’ `view` property are less strictly validated so you can store information beyond geodata there.
+- Fixed: appending with hidden or personal variables could fail. Those are not good reasons, and we no longer fail for them.
+- Appending could in some circumstances resurrect references to variables that had been deleted, by rederiving other tones. No more zombies.
 
 ### 2.28.22 (2016-08-30)
 
