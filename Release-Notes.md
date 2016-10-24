@@ -1,4 +1,31 @@
+### 3.1.91 (2016-10-19)
+
+cleanup of some stale bits in preparation for versioning improvements
+merge changes from parent into a fork
+maps for census region now available
+spss export bug of subvars with different missing data
+spss export lowercasing
+some multiple items for dataset orders
+post to stream is now faster, streaming requests too
+decks could be saved to wrong dataset
+409 conflict advises force true
+excluding missing in cat arrays could clobber names
+crunchbox crosstabs could cell percentage 
+
 ### 3.1.84 (2016-10-15)
+
+beta wouldn't load on ie
+precompute cubes for mr and filters
+refinements of crunchbox tables
+variablegeodata blocked savepoints
+r for managing ds viewer permissions (export, share), improvements to api also
+build for web app improvements
+better projects support help pages
+reporting to users about batchstreams
+export including hidden and personal variables
+csv export bugfix, list index out of range
+
+
 ### 3.1.68 (2016-10-11)
 
 filters now support grouping
@@ -7,7 +34,9 @@ editing variable categories could 500
 deployment batchstreams
 improvements to streaming instruments
 savepoints via an oplog
-
+refinements to display of crunchbox graphs
+documentation now available for MR views api
+renaming of subvariables in a single request (validation relax)
 
 ### 3.1.57 (2016-10-08)
 
