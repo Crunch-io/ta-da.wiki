@@ -1,3 +1,54 @@
+### 3.2.47 (2016-11-15)
+### 3.2.36 (2016-11-10)
+### 3.2.28 (2016-11-07)
+
+- 
+
+### 3.2.18 (2016-11-03)
+
+- We thank the YouGov Profiles team for their work on _customizing display settings_ in the web app and are pleased to accept their pull request. 
+- the parameters to a crunchbox now include display settings, to make sharing and embedding individual analyses work better.
+- :world_map: crunchbox geodata is now included without having to load the whole variables catalog
+- Crunchboxes should load faster by prioritizing the analyses and doing some other stuff in the background.
+- fixed: the `table/` endpoint included some personal variables when it should not have.
+- fixed: combining categories and editing them later didn’t work right in the app. Now you can arrange and rearrange at will.
+- fixed: a longstanding bug in the web app where showing the mean of a variable and then clicking the x to remove it would lead to a blank workspace.
+
+### 3.2.8 (2016-10-28)
+
+- **`beta` is dead, long live `app!`**
+- To boost performace, some arguments are pre-evaluated some of the time.
+- For extremely small displays, variable descriptions (usually question wording) is now suppressed in crunchboxes.
+- In the web app, card view for categorical arrays now shows a range of both valid and missing, because each response (row) may be different.
+- Documentation at support.crunch.io now includes the “Permissions” tab which lets editors set a default weight, as well as control whether viewers (clients) can change the weight, and whether they can export data.
+- fixed: numeric variable cards included missing values in their valid count, which is contrary to the whole concept of missingness.
+- fixed: the list of datasets managed to swap the “start date” and “description” columns.
+
+### 3.2.0 (2016-10-27)
+
+- The database can now load alternate versions of data than `master__tip`. It’s like the upside-down in Stranger Things, except without many-toothèd monsters (we hope).
+- fixed: some columns of `text` data could only hold tens of thousands of values. Now text columns support about a million unique values.
+- fixed: editing array variables could cause the names to disappear and then show “Missing”. They have been found.
+
+### 3.1.111 (2016-10-25)
+
+- Now, when datasets already include a weight variable, the alias of the weight variabe can be specified in the create-dataset request. See docs.crunch.io for details. 
+- Slides in the deck now expose all of their analyses, and are capable of loading them in the web app.
+- fixed: sometimes appends would fail without a reason. Now they either succeed or are kind enough to explain the problem better.
+- fixed: the name of the file for tab books was made for robots. Now it is made for humans.
+
+### 3.1.100 (2016-10-22)
+
+link sharing in crunchbox
+better response time for streaming requests
+pagination for univariate barplots in crunchbox
+notes for crunchbox
+cr-select for maps in crunchbox
+- fixed: ‘viewer’ members of projects couldn’t export csvs of their datasets. Now they can!
+- fixed: derivations of some multiple-response and array variables could not be displayed. Now they can. This also allows new data to be appended to the same datasets.
+
+
+
 ### 3.1.91 (2016-10-19)
 
 cleanup of some stale bits in preparation for versioning improvements
