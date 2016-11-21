@@ -1,8 +1,29 @@
 ### 3.2.47 (2016-11-15)
-### 3.2.36 (2016-11-10)
-### 3.2.28 (2016-11-07)
 
-- 
+- Working with multiple response variables could be confusing, with drop zones doing not quite what they should have done. They should now work better.
+- It is no longer possible to change both the `subvariables` and `subreferences` of an array or multiple response variable, because the correct order of operations is not defined.
+- Due to @nealrichardson’s laserlike focus on a cURL bug in R, requests that were slow are now fast — for more see curlissue/repo.
+- A draft of a UI to create CrunchBoxes is now available for testing by select users.
+- Slides having on-the-fly filters are now reloadable, as they should always have been.
+- Tab books now export (1) only the variables selected in the UI; (2) in the correct order.
+- fixed: a nasty iteration-mutation bug where some dataset or tab book exports with lots of variables selected would fail.
+- fixed: searching for datasets in the datasets list produced strange indentation of some results. Oops! We were using a jagged ruler so we found a straight one.
+
+### 3.2.38 (2016-11-10)
+
+This deployment includes a lot of bug fixes throughout the system.
+
+- fixed: search index errors produced a *lot* of excess email. Now it only produces a lot; the excess has been scaled back.
+- fixed: categorical arrays in tab books incorrectly set cell number formatting as if it were percentages. Now it only does that when they are actually percentages.
+- fixed: decks could have extra slides, sometimes from the wrong dataset, mysteriously show up. We dumped everything out on the floor, sorted it into piles, then put it back in the deck drawers in correct drawer organizers.
+- fixed: when creating new personal variables, such as by combining categories, they showed up in an unexpected place in the order. We found a better home for them.
+- fixed: the multiple-conditions “new categorical variable” builder was not rendering the counts for categories correctly as you built it.
+- fixed: some filters in some datasets would cause bad requests because they incorrectly had all-caps “AND” and “OR” in their definitions. They have been changed to lower case and now load.
+- fixed: the `table/` endpoint sometimes timed out because it was gathering far too much information before responding with only some of it.
+- fixed: in export and tab books, editors can now always include hidden variables if they would like to (they are shown greyed out in the app).
+- fixed: when crunchboxes are very, very small, clicking anywhere will cause them to open in a full-screen embed window so users can actually interact with them.
+- fixed: crosstabs were supposed to have fixed header rows and columns (labels), but sometimes they didn’t. They now sit and stay, like good dogs.
+- fixed: crunchbox stacked bars with values >100% because of premature rounding.
 
 ### 3.2.18 (2016-11-03)
 
