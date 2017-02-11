@@ -3,8 +3,8 @@
 - Tab book excel exports now contain the marginal count (base) in their direction of percentaging.
 - When dataset definitions contain derivations, they were ignoring the descriptions. Now the description is correctly set at creation time.
 - Multiple response variables with complex missingness patterns ([non-uniform; varying per-item](http://docs.crunch.io/#non-uniform-basis)) can now be used in 3-way tables in the app.
-- When exporting data to SPSS .sav format, our date/time variables apparently set a different formatting setting than SPSS users expected; we have brought it into line with their requests.
-- We made the box where you type emails to share with a little friendlier.
+- When exporting data to SPSS .sav format, our date/time variables apparently set a different formatting setting than SPSS users expected; we have brought it into line with their requests. 📆 📅 🗓 
+- We made the box where you type emails to share with a little friendlier. 📧 
 - Fixed: Streaming data automatic appends (batch streams) timed out more than it should, so we gave it a little more time to complete.
 - Fixed: [`copy_from`](http://docs.crunch.io/#patch84) for filters, analyses, and other dataset effects could time out on large datasets; it will now complete its work asynchronously.
 - Documentation about [multitables](http://docs.crunch.io/#multitables) has been improved.
@@ -17,6 +17,15 @@
 - Fixed: the display controls fade out again.
 
 ### 3.2.185 (2017-02-03)
+
+- SPSS .sav exports of categorical data by ids set their print format to have 0 decimal places.
+- Likewise, SPSS exports of missing values for date/time and text variables should now better reflect what users expect.
+- When creatin multitables in the app, the ‘hide columns’ transformation works better than it did.
+- Certain appends timed out when they should not have done. Now they append!
+- The footnote in tables with multiple response variables (that they “do not sum to 100%”) has returned!
+- The tooltip about “save” in card view is less confusing, we hope. It’s sort of like a bookmark, restoring the view with that card in it.
+- Fixed: variable cards for text variables could not be loaded because their ‘summary’ returned an error. Now it returns a summary.
+- Fixed: when selecting variables to export or use in a tab book, groups that were all selected didn’t show a check. ☑️ 
 
 ### 3.2.171 (2017-01-30)
 
