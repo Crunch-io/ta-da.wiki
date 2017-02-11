@@ -26,6 +26,7 @@
 - The tooltip about “save” in card view is less confusing, we hope. It’s sort of like a bookmark, restoring the view with that card in it.
 - Fixed: variable cards for text variables could not be loaded because their ‘summary’ returned an error. Now it returns a summary.
 - Fixed: when selecting variables to export or use in a tab book, groups that were all selected didn’t show a check. ☑️ 
+- Fixed: combined variables’ properties had a stray word ‘items’ hanging out below their categories. No more.
 
 ### 3.2.171 (2017-01-30)
 
