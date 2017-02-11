@@ -1,8 +1,34 @@
+### 3.2.200 (2017-02-10)
+
+- Tab book excel exports now contain the marginal count (base) in their direction of percentaging.
+- When dataset definitions contain derivations, they were ignoring the descriptions. Now the description is correctly set at creation time.
+- Multiple response variables with complex missingness patterns ([non-uniform; varying per-item](http://docs.crunch.io/#non-uniform-basis)) can now be used in 3-way tables in the app.
+- When exporting data to SPSS .sav format, our date/time variables apparently set a different formatting setting than SPSS users expected; we have brought it into line with their requests.
+- We made the box where you type emails to share with a little friendlier.
+- Fixed: Streaming data automatic appends (batch streams) timed out more than it should, so we gave it a little more time to complete.
+- Fixed: [`copy_from`](http://docs.crunch.io/#patch84) for filters, analyses, and other dataset effects could time out on large datasets; it will now complete its work asynchronously.
+- Documentation about [multitables](http://docs.crunch.io/#multitables) has been improved.
+- In the app sometimes the escape key didn’t dismiss a panel; now it more often does. ⌨️ 
+- Multitables with long variable names sometimes behaved badly in the app, causing row labels not to line up with the table. We’ve applied some constraints and judicious use of a ruler. 📏 
+- Likewise, long row labels in multitables with hypothesis testing enabled caused some unfortunate side effects that have now gone away.
+- Fixed: when organizing filters in the app, clicking ‘save’ did not save. Now they can be saved.
+- Fixed: when changing the weight in the app, multitables did not refresh. Now they do.
+- Fixed: certain toggles in the app thought it was opposite day and did the reverse of what they said they were set to. Since opposite day is not a thing, they now do what they say.
+- Fixed: the display controls fade out again.
+
+### 3.2.185 (2017-02-03)
+
+### 3.2.171 (2017-01-30)
+
+### 3.2.159 (2017-01-26)
+
+### 3.2.144 (2017-01-19)
+
 ### 3.2.47 (2016-11-15)
 
 - Working with multiple response variables could be confusing, with drop zones doing not quite what they should have done. They should now work better.
 - It is no longer possible to change both the `subvariables` and `subreferences` of an array or multiple response variable, because the correct order of operations is not defined.
-- Due to @nealrichardson’s laserlike focus on a cURL bug in R, requests that were slow are now fast — for more see curlissue/repo.
+- Due to @nealrichardson’s laserlike focus on a cURL bug in R, requests that were slow are now fast — for more see https://github.com/jeroenooms/curl/issues/79.
 - A draft of a UI to create CrunchBoxes is now available for testing by select users.
 - Slides having on-the-fly filters are now reloadable, as they should always have been.
 - Tab books now export (1) only the variables selected in the UI; (2) in the correct order.
