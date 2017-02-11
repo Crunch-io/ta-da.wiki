@@ -95,11 +95,11 @@ This deployment includes a lot of bug fixes throughout the system.
 
 ### 3.1.100 (2016-10-22)
 
-link sharing in crunchbox
-better response time for streaming requests
-pagination for univariate barplots in crunchbox
-notes for crunchbox
-cr-select for maps in crunchbox
+- link sharing in crunchbox
+- better response time for streaming requests
+- pagination for univariate barplots in crunchbox
+- notes for crunchbox
+- cr-select for maps in crunchbox
 - fixed: ‘viewer’ members of projects couldn’t export csvs of their datasets. Now they can!
 - fixed: derivations of some multiple-response and array variables could not be displayed. Now they can. This also allows new data to be appended to the same datasets.
 
@@ -107,70 +107,70 @@ cr-select for maps in crunchbox
 
 ### 3.1.91 (2016-10-19)
 
-cleanup of some stale bits in preparation for versioning improvements
-merge changes from parent into a fork
-maps for census region now available
-spss export bug of subvars with different missing data
-spss export lowercasing
-some multiple items for dataset orders
-post to stream is now faster, streaming requests too
-decks could be saved to wrong dataset
-409 conflict advises force true
-excluding missing in cat arrays could clobber names
-crunchbox crosstabs could cell percentage 
+- cleanup of some stale bits in preparation for versioning improvements
+- merge changes from parent into a fork
+- maps for census region now available
+- spss export bug of subvars with different missing data
+- spss export lowercasing
+- some multiple items for dataset orders
+- post to stream is now faster, streaming requests too
+- decks could be saved to wrong dataset
+- 409 conflict advises force true
+- excluding missing in cat arrays could clobber names
+- crunchbox crosstabs could cell percentage 
 
 ### 3.1.84 (2016-10-15)
 
-beta wouldn't load on ie
-precompute cubes for mr and filters
-refinements of crunchbox tables
-variablegeodata blocked savepoints
-r for managing ds viewer permissions (export, share), improvements to api also
-build for web app improvements
-better projects support help pages
-reporting to users about batchstreams
-export including hidden and personal variables
-csv export bugfix, list index out of range
+- beta wouldn't load on ie
+- precompute cubes for mr and filters
+- refinements of crunchbox tables
+- variablegeodata blocked savepoints
+- r for managing ds viewer permissions (export, share), improvements to api also
+- build for web app improvements
+- better projects support help pages
+- reporting to users about batchstreams
+- export including hidden and personal variables
+- csv export bugfix, list index out of range
 
 
 ### 3.1.68 (2016-10-11)
 
-filters now support grouping
-localized number formatting!
-editing variable categories could 500
-deployment batchstreams
-improvements to streaming instruments
-savepoints via an oplog
-refinements to display of crunchbox graphs
-documentation now available for MR views api
-renaming of subvariables in a single request (validation relax)
+- filters now support grouping
+- localized number formatting!
+- editing variable categories could 500
+- deployment batchstreams
+- improvements to streaming instruments
+- savepoints via an oplog
+- refinements to display of crunchbox graphs
+- documentation now available for MR views api
+- renaming of subvariables in a single request (validation relax)
 
 ### 3.1.57 (2016-10-08)
 
-variable.delete could leave some things behind
-creating public widget fails at writing the variables catalog 
-cursor drag thing when dragging datasets
-variable.bind is not replayable
-migrating while appending errors
-insert new subvar fails trying to pad existing rows
-you can relinquish ownership to a project even if not an editor of proj
-move dataset out of project 
-'duplicated' function 
-appending bug in batches align extra base array
-timestamp of saved version
+- variable.delete could leave some things behind
+- creating public widget fails at writing the variables catalog 
+- cursor drag thing when dragging datasets
+- variable.bind is not replayable
+- migrating while appending errors
+- insert new subvar fails trying to pad existing rows
+- you can relinquish ownership to a project even if not an editor of proj
+- move dataset out of project 
+- 'duplicated' function 
+- appending bug in batches align extra base array
+- timestamp of saved version
 
 ### 3.1.40 (2016-10-04)
 
-copy things between datasets
-really fix broken arrays
-too many requests to feature flag from whaam
-force merge discards savepoints
-whaam import of new dataset should provide savepoint=false
-more deployment love
-pk set on creation
-creating ds with vars with geodata was broken
-sharable links could do the wrong thing in the app
-everyone can see them now
+- copy things between datasets
+- really fix broken arrays
+- too many requests to feature flag from whaam
+- force merge discards savepoints
+- whaam import of new dataset should provide savepoint=false
+- more deployment love
+- pk set on creation
+- creating ds with vars with geodata was broken
+- sharable links could do the wrong thing in the app
+- everyone can see them now
 
 ### 3.1.28 (2016-09-30)
 
