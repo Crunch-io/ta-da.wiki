@@ -30,7 +30,24 @@
 
 ### 3.2.171 (2017-01-30)
 
+- Another iteration of `copy_from` fixes adapting to users’ experience, well, copying_from.
+- Fixed: SPSS .sav export of numeric variables did not indicate missing values appropriately. Now it does.
+- The legend for statistical significance now appears in multitables. Also, the alignment of base rows now respects hidden columns where it did not before.
+- Fixed: “Use as weight” on numeric variables did not set the variable as a weight, which is required before using it as one.
+- Fixed: manipulating tables and graphs more often works as expected — for example when you remove a column variable, it is removed.
+- Fixed: When organizing variables and not showing hidden variables, the other ones didn’t show up right away because they were paginated beyond the hidden ones. The hidden ones no longer take up that space.
+
 ### 3.2.159 (2017-01-26)
+
+- Multitables in the app now contain a row reporting the N in the direction of percentaging, as do other tables in the app.
+- Multiple response variables with varying-by-item missingness now perform on-axis margin and percentages correctly (that is: a row multiple-response by a column categorical will compute the percentage within each item across categories that sum to 100%).
+- Sometimes, indexing could cause a Query Timeout when it really should not be able to. Now it cannot.
+- A few improvements to search indexing; more to come. 🔍 
+- Making filters just got easier, by suggesting a name and prompting editing or confirmation when you click save.
+- Fixed: a bug in extending datasets ([material right join](http://docs.crunch.io/#merging-and-joining-datasets)) regarding categorical data. Also, another failure on join keys that will never happen again.
+- Fixed: selecting “is all of” in the filter builder did not set the option; in fact, it just sat there. Now it makes the filter you want.
+- Fixed: Also in the filter builder, range selectors weren’t doing the right thing. Now the show the range selected.
+- Fixed: an obscure append bug relating to combined categories in certain variables with few unique values, that gave a very cryptic message to users regarding “indices” and “integer or boolean type”. No more.
 
 ### 3.2.144 (2017-01-19)
 
