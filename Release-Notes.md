@@ -1,6 +1,6 @@
 ### Next Deploy Release Number Here
-- Loading very large datasets no longer times out.
-- New users with no projects no longer get a bunch of console errors.
+- Loading very large datasets no longer times out in some more cases where it did before.
+- New users who are not members of any ‘projects’ are now greeted by the application and their personal project, rather than a stream of console errors. We thought that would be a little more welcoming.
 
 ### 3.2.200 (2017-02-10)
 
