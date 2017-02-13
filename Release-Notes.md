@@ -1,3 +1,7 @@
+### Next Deploy Release Number Here
+- Loading very large datasets no longer times out.
+- New users with no projects no longer get a bunch of console errors.
+
 ### 3.2.200 (2017-02-10)
 
 - Tab book excel exports now contain the marginal count (base) in their direction of percentaging.
