@@ -1,7 +1,7 @@
 ### Next Deploy Release Number Here
-- Loading very large datasets no longer times out in some more cases where it did before.
-- New users who are not members of any ‘projects’ are now greeted by the application and their personal project, rather than a stream of console errors. We thought that would be a little more welcoming.
-– Now when you are prompted for a name after saving a filter, you can just press <enter> after entering it.
+- Loading very large datasets no longer times out in some more cases where it did before.  
+- New users who are not members of any ‘projects’ are now greeted by the application and their personal project, rather than a stream of console errors. We thought that would be a little more welcoming.  
+– Now when you are prompted for a name after saving a filter, you can just press <enter> after entering it.  
 – Users had asked for a way to save all applied filters into a single filter, so we've added a new "Save Applied Filters" option that appears in the filter dropdown that does just that. 
 
 ### 3.2.200 (2017-02-10)
