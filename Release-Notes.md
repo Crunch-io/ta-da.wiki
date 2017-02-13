@@ -67,6 +67,8 @@
 ### 3.2.127
 
 - Fixed: the order of saved analyses in a deck can be changed again.
+- Fixed: Certain datasets with a very ancient history 📜  could not merge because their ancestors could not be located. Their ancestors weren’t needed for merging, so the system now leaves them in peace.
+- Fixed: search results in card view could behave strangely. Now, clicking and dragging them works as expected.
 
 ### 3.2.47 (2016-11-15)
 
