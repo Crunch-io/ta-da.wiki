@@ -51,6 +51,23 @@
 
 ### 3.2.144 (2017-01-19)
 
+- The “Deck” to save analyses now appears in card view in the app. “Saving” a variable card will load card view with that variable card leftmost, and export a univariate table of it.
+- A new [‘selections’ function](http://docs.crunch.io/#function-terms) allows a dimension to request to ‘collapse’ categories of a multiple response or array variable into 3: ‘Selected’, ‘Not selected’, and ‘Missing’ (with fixed ids `1`, `0`, and `-1` respectively). Support for variables that require this function will develop over time throughout the application and other components.
+- Tab books can now produce a single page of output, rather than one row variable per sheet.
+- Tab book data can also be retrieved as JSON rather than just the formatted xlsx, so that other clients than the crunch exporter might consume computed multitables.
+- Deleting datasets and versions thereof could leaving some residue, which such actions cannot anymore. 🚮 
+- Streaming datasets can now create variables with metadata without simultaneously providing values.
+- It is now possible to choose in SPSS .sav exports whether to use the variable’s `name` or `description` as the SPSS `varlabel` with option [`var_label_field`](http://docs.crunch.io/#views).
+- Various improvements to streaming should make it more reliable and stable.
+- Fixed: the decimal place control in the web app sometimes would be visible but disabled, when clearly it would make sense to have more decimal places. It is now enabled/disabled in a much more intuitive manner.
+- Fixed: when changing aliases, they appeared not to refresh in the app.
+- Fixed: the target of a merge did not have its `last_modified` field updated so it appeared older than it truly was.
+- Fixed: `copy_from` could set an invalid weight variable in the new dataset. It now maps the weight variable by alias, as it always claimed to do. 
+
+### 3.2.127
+
+- Fixed: the order of saved analyses in a deck can be changed again.
+
 ### 3.2.47 (2016-11-15)
 
 - Working with multiple response variables could be confusing, with drop zones doing not quite what they should have done. They should now work better.
