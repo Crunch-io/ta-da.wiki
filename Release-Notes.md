@@ -4,6 +4,7 @@
 - New users who are not members of any ‘projects’ are now greeted by the application and their personal project, rather than a stream of console errors. We thought that would be a little more welcoming.
 - Now when you are prompted for a name after saving a filter, you can just press enter after entering it.  
 - Users had asked for some way to save all applied filters into a single filter, so we’ve added an option to the filter menu to do that by clicking “Save Applied Filters…” 
+- Non-uniform multiple response variables did not display an ‘All’ margin in the app. Now they do.
 - The app’s interface to share a dataset got a style update 💃 
 - Fixed: an issue with csv exports and hidden variables
 - Fixed: it had become impossible to make many kinds of changes to multiple response and array variables in the app, due to an api that needed to be changed. So, we changed it, and you can now edit and change the order of those variables again!
