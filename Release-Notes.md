@@ -1,9 +1,17 @@
 ### `next deployed rel` (`date`)
 
+#### User Visible Fixes:
+
+- Variable organizer has been fixed to re-align buttons as necessary. Button names have also been improved, making it easier to know which one you'd like to activate.
 - A number of details that were wrong and quite distracting to our graphic designer have been made right and pleasing unto her.
 - Fixed: if a user deleted a variable used in a multitable definition, or changed its type, the multitable would fail to load in a very opaque (as in blank white screen) sort of way. Now invalid definitions are removed.
 - Tab books and deck exports have regained some formatting and ‘frozen panes’ that briefly they had lost. Like when your luggage is lost but then they bring it to your hotel the next day.
 - Subtle stylistic refinements to a few higher-visibility interface elements for clarity and balance. These elements now pop without being "in your face".
+
+#### Hidden fixes:
+
+- Updated a flaky test: Tasks were being completed too fast, thereby causing a race between completion and the task being checked for existing. The task has been told to slow down, and has fallen in-line.
+- Migrated from action's to revisions, because moving data around is what we do!
 
 ### 3.2.207 (2017-02-14) 💞 
 
