@@ -1,5 +1,7 @@
 ### `next deployed rel` (`date`)
 
+### 3.3.0 (2017-02-21)
+
 #### User Visible Fixes:
 
 - Variable organizer has been fixed to re-align buttons as necessary. Button names have also been improved, making it easier to know which one you'd like to activate.
