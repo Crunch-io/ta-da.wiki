@@ -5,6 +5,7 @@
 - Display no longer "goes nuts" when a text variable with long responses is used as the columns in a crosstab.
 - In tab books, row marginals are now being shown when using row percentages.
 - Now able to make multitables and tab books from rcrunch.
+- Properly handling the original referrer for a shared Crunchbox.
 
 #### Behind-the-scenes fixes:
 
