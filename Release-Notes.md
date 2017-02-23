@@ -1,19 +1,19 @@
 ### `next deployed rel` (`date`)
 
+### 3.3.8 (2017-02-23)
+
 #### User Visible Fixes:
 
 - Display no longer "goes nuts" when a text variable with long responses is used as the columns in a crosstab.
 - In tab books, row marginals are now being shown when using row percentages.
-- Now able to make multitables and tab books from rcrunch.
 - Properly handling the original referrer for a shared Crunchbox.
 
 #### Behind-the-scenes fixes:
 
 - Fixed: Some actions might not be registered in workers at the time a play workflow happens.
-- Improved zz9 tests with regard to query timeouts
 - Now including hostname in streaming error email subject
 
-### 3.3.0 (2017-02-21)
+### 3.3.0 (2017-02-22)
 
 #### User Visible Fixes:
 
@@ -25,8 +25,7 @@
 
 #### Behind-the-scenes fixes:
 
-- Updated a flaky test: Tasks were being completed too fast, thereby causing a race between completion and the task being checked for existing. The task has been told to slow down, and has fallen in-line.
-- Migrated from action's to revisions, because moving data around is what we do!
+- Migrated from actions to revisions, because moving data around is what we do!
 
 ### 3.2.207 (2017-02-14) 💞 
 
