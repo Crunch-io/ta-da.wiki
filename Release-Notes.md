@@ -1,5 +1,18 @@
 ### `next deployed rel` (`date`)
 
+### 3.4.2 (2017-02-25)
+
+#### User Visible Fixes:
+
+- Multitables may now be edited again
+- Include/exclude work for multiple response variables
+- Filtering query on variable == other variable has been fixed
+- Weight variables were switched to Shoji order  
+
+#### Behind-the-scenes fixes:
+
+- zz9 now has a separate cleaning process
+
 ### 3.3.8 (2017-02-23)
 
 #### User Visible Fixes:
