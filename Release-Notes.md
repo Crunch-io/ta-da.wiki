@@ -1,6 +1,6 @@
 ### 3.5.9 (2017-03-02)
 
-* When sharing a crunchbox, it is not possible to include a persistent referrer.
+* When sharing a crunchbox, it is now possible to include a persistent referrer.
 * The service behind _notebooks_ and _dashboards_ in the app was down and is now up.
 * The database is now more intelligently aware of free disk space in its environment.
 * Recent performance work has eliminated most causes of timeouts when loading large datasets and some catalogs of datasets such as `joins/`.
