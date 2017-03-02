@@ -1,3 +1,13 @@
+### 3.5.9 (2017-03-02)
+
+* When sharing a crunchbox, it is not possible to include a persistent referrer.
+* The service behind _notebooks_ and _dashboards_ in the app was down and is now up.
+* The database is now more intelligently aware of free disk space in its environment.
+* Recent performance work has eliminated most causes of timeouts when loading large datasets and some catalogs of datasets such as `joins/`.
+* We’ve also squeezed major speed improvements out of the loading of datasets in the web app.
+* Users switching between hosts (such as between [app](https://app.crunch.io/) and [profiles](https://profiles.crunch.io)) could have datasets say they could not be opened; now they open as expected.
+* The ‘tabs’ on three-way tables in the app received a design update.
+* Editing multiple response variables sometimes claimed that changes “could not be saved” for a pretty silly reason; they can now be saved.
 
 ### 3.5.0 (2017-03-01) 🔍 🍀 
 
@@ -8,6 +18,11 @@ This release is a major upgrade to our search infrastructure and improves perfor
 * better relevance for whole-word matching
 * better phrase matching using quotes
 * dataset name has higher relevance
+
+### 3.4.4 (2017-02-27)
+
+* Stray dataset snapshots without correct version tags were removed.
+* A number of small visual elements in the app got updates or details polished.
 
 ### 3.4.2 (2017-02-25)
 
