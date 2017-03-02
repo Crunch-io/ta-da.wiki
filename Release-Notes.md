@@ -1,4 +1,13 @@
-### `next deployed rel` (`date`)
+
+### 3.5.0 (2017-03-01) 🔍 🍀 
+
+This release is a major upgrade to our search infrastructure and improves performance of searches, reliability of the search index contents, and quality of the results returned, specifically:
+
+* performance and permissions improvements based on dataset-variable relationship addition
+* better underscore matching
+* better relevance for whole-word matching
+* better phrase matching using quotes
+* dataset name has higher relevance
 
 ### 3.4.2 (2017-02-25)
 
@@ -6,25 +15,25 @@
 
 - Multitables may now be edited again
 - Include/exclude work for multiple response variables
-- Filtering query on variable == other variable has been fixed
-- Weight variables were switched to Shoji order  
+- Filtering a query on `variable == other variable` has been fixed
+- Weight variables, formerly a `catalog`, are now a `Shoji:order`  
 
 #### Behind-the-scenes fixes:
 
-- zz9 now has a separate cleaning process
+- the data store now has a separate cleaning process
 
 ### 3.3.8 (2017-02-23)
 
 #### User Visible Fixes:
 
-- Display no longer "goes nuts" when a text variable with long responses is used as the columns in a crosstab.
+- Display no longer “goes nuts” when a text variable with long responses is used as the columns in a crosstab.
 - In tab books, row marginals are now being shown when using row percentages.
-- Properly handling the original referrer for a shared Crunchbox.
+- Properly handling the original referrer when sharing a Crunchbox.
+- Now including hostname in streaming error email subject, as requested by users who stream datasets to more than one host.
 
 #### Behind-the-scenes fixes:
 
 - Fixed: Some actions might not be registered in workers at the time a play workflow happens.
-- Now including hostname in streaming error email subject
 
 ### 3.3.0 (2017-02-22)
 
