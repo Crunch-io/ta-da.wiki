@@ -1,3 +1,15 @@
+### 3.5.19 (2017-03-06)
+
+* More search ranking and indexing improvements (follow-ups from the 3.5.0 changes).
+* Parts of the application where users need to fulfill multiple steps to continue — such as creating new filters or building weights or categorical variables — now prompt with more consistent (and colorful) messages.
+* When exporting data to spss or csv, users can now [specify a value](http://docs.crunch.io/#views) to use for missing data.
+* Tables and multitables in the web app now show *unweighted* base rows/columns as appropriate, even when displaying weighted percentages. (The option to go back and show weighted Ns will be implemented in the future.)
+* It is now possible to set a scalar (single constant) value when creating a new variable.
+* Stray user dataset preferences and user variable orders found malingering in the database have been cleaned up.
+* Fixed: dataset viewers (those who cannot edit the dataset) no longer have an ineffective “account settings” option since they do not control their accounts.
+* Fixed: on large datasets (like Profiles), users too often saw messages about the dataset having changed when it had not.
+* Fixed: the ‘Viewers can share’ option for datasets now works as [described](http://support.crunch.io/crunch/crunch_sharing-properties.html).
+
 ### 3.5.9 (2017-03-02)
 
 * When sharing a crunchbox, it is now possible to include a persistent referrer.
