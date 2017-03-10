@@ -1,3 +1,34 @@
+### Unreleased fixes
+
+#### Visible
+
+* Fixed: due to a bug in locking :lock: large datasets became unusable — even for looking at! — for all users after editing even their own personal variables. Now, other users can still go about their business and even the user who edited something can work with the rest of the data
+* Shared multitables will now continue to function even when you add new data
+* Creating new personal derived variables could cause timeouts and or slowness. Process has been given a stern talking to and will now complete tasks faster.
+* Added header row options for CSV export of datasets, no longer will you have to guess what a column refers to!
+
+#### Invisible, behind the scenes
+
+### 3.5.34 (2017-03-10, deployed)
+
+#### Visible
+* Consistent defaults for margin and proptable: Fixed a potential issue with the frontend displaying the wrong percentages for weighted counts. A retrospective document is available, please contact support@crunch.io for details
+* Unless the user is the current editor of the dataset, we no longer notify about editor changes
+* Creating an array without values will no longer raise a validation error
+* A new API was introduced to delete Crunchboxes for those users that like to create and iterate and had a long list
+* Inviting an existing user would email them without providing an easy to click link to sign-in, users now get a speedy link back to Crunch
+* the JSON tabbook export API now exports the same data used internally to generate Excel spreadsheets, allowing API consumers to easily get access to the same data and create their own exported data
+* UI and UX fixes that hopefully provide a more unified and cleaner experience for Crunch users
+* Hidden columns in multitable builder and editor now stay in their place. Hide and seek champions!
+* Tabbook exports may now have a Table of Contents sheet that link directly to the tab with the relevant data. No longer do you have to hunt for the right Excel sheet, click and off you go! Also has fantastic support for single sheet exports!
+* Canceling a change in the user settings panel will now do the correct thing: Cancel your changes.
+
+#### Invisible, we make things better and faster
+
+* Force SSL for Google Analytics, saving a round-trip
+* Bugfixes for handling of a user's dataset preferences
+* Indexing for search was improved.
+
 ### 3.5.19 (2017-03-06)
 
 * More search ranking and indexing improvements (follow-ups from the 3.5.0 changes).
