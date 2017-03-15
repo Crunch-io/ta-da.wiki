@@ -1,3 +1,9 @@
+### 3.5.46 (2017-03-15, not deployed)
+
+#### Visible
+
+* Fixed: When category names were long, the categories editor layout was broken. 
+
 ### 3.5.45 (2017-03-15, not deployed)
 
 #### Visible
