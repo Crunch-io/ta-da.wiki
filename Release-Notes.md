@@ -1,3 +1,11 @@
+### 3.5.45 (2017-03-15, not deployed)
+
+#### Visible
+
+* Fixed: Unregistered emails that contained number characters couldn't be entered in the share dialog box.
+* Fixed: The "viewers can share" appeared as "NO" briefly even if the value was "Yes"
+* Fixed: Drag accordion doesn't work in IE. 
+
 ### Unreleased fixes
 
 #### Visible
