@@ -2,8 +2,8 @@
 
 #### Behind-the-scenes
 
-* Fixed: Variables with duplicate categories keys now throw appropriate 400 messages
 * CrunchBox data now includes creation timestamps for easier organizational manipulatory fiddling.
+* Fixed: Variables with duplicate categories keys now throw appropriate 400 messages. Check yo'self!
 
 ### 3.5.46 (2017-03-15, not deployed)
 
