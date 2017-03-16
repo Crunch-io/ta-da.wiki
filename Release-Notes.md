@@ -1,3 +1,10 @@
+### 3.5.51 (2017-03-16, not deployed)
+
+#### Behind-the-scenes
+
+* Fixed: Variables with duplicate categories keys now throw appropriate 400 messages
+* CrunchBox data now includes creation timestamps for easier organizational manipulatory fiddling.
+
 ### 3.5.46 (2017-03-15, not deployed)
 
 #### Visible
