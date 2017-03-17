@@ -1,53 +1,35 @@
-#### Visible
-
-* Fixed: In the share modal, the "Share" button is enabled even if the user hasn't specified at least one user to share with. 
-
-### 3.5.56 (2017-03-16, not deployed)
+### 3.5.x (unreleased)
 
 #### Visible
 
+#### Invisible (the ghost in the machine)
+
+### 3.5.56 (2017-03-17, deployed)
+
+#### Visible
+
+CrunchBoxes now have a variety of new and improved features:
+
+- Improved the CrunchBox builder to allow previews of the newly created CrunchBox
+- New ways to easily share the data with a variety of social networks to allow more user interaction with the data
+- Social media posts will now provide a rich preview of the content to increase user engagement
+
+* Fixed: In the share modal, the "Share" button is enabled even if the user hasn't specified at least one user to share with.
 * Fixed: Changing weight now properly updates numeric and date-time variable cards
 * Fixed: Significance (p values) now correctly calculated after making modifications to variable cards.
-
-
-### 3.5.52 (2017-03-16, not deployed)
-
-#### Visible
-
-* Fixed: Changing weight now properly updates numeric and date-time variable cards
-* Fixed: Significance (p values) now correctly calculated after making modifications to variable cards.
-
-### 3.5.51 (2017-03-16, not deployed)
-
-#### Behind-the-scenes
-
-* CrunchBox data now includes creation timestamps for easier organizational manipulatory fiddling.
-* Fixed: Variables with duplicate categories keys now throw appropriate 400 messages. Check yo'self!
-
-### 3.5.46 (2017-03-15, not deployed)
-
-#### Visible
-
 * Fixed: When category names were long, the categories editor layout was broken. 
-
-### 3.5.45 (2017-03-15, not deployed)
-
-#### Visible
-
 * Fixed: Unregistered emails that contained number characters couldn't be entered in the share dialog box.
 * Fixed: The "viewers can share" appeared as "NO" briefly even if the value was "Yes"
-* Fixed: Drag accordion doesn't work in IE. 
-
-### Unreleased fixes
-
-#### Visible
-
-* Fixed: due to a bug in locking :lock: large datasets became unusable — even for looking at! — for all users after editing even their own personal variables. Now, other users can still go about their business and even the user who edited something can work with the rest of the data
+* Fixed: Dragging variables in IE now works as intended.
+* Fixed: Locked :lock: and large datasets became unusable — even for looking at! — for all users after editing even their own personal variables. Now, other users can still go about their business and even the user who edited something can work with the rest of the data
 * Shared multitables will now continue to function even when you add new data
 * Creating new personal derived variables could cause timeouts and or slowness. Process has been given a stern talking to and will now complete tasks faster.
 * Added header row options for CSV export of datasets, no longer will you have to guess what a column refers to!
 
 #### Invisible, behind the scenes
+
+* CrunchBox data now includes creation timestamps for easier organizational manipulatory fiddling.
+* Fixed: Variables with duplicate categories keys now throw appropriate 400 messages.
 
 ### 3.5.34 (2017-03-10, deployed)
 
