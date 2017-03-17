@@ -1,3 +1,10 @@
+### 3.5.52 (2017-03-16, not deployed)
+
+#### Visible
+
+* Fixed: Changing weight now properly updates numeric and date-time variable cards
+* Fixed: Significance (p values) now correctly calculated after making modifications to variable cards.
+
 ### 3.5.51 (2017-03-16, not deployed)
 
 #### Behind-the-scenes
