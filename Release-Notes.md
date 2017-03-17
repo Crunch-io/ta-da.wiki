@@ -1,3 +1,15 @@
+#### Visible
+
+* Fixed: In the share modal, the "Share" button is enabled even if the user hasn't specified at least one user to share with. 
+
+### 3.5.56 (2017-03-16, not deployed)
+
+#### Visible
+
+* Fixed: Changing weight now properly updates numeric and date-time variable cards
+* Fixed: Significance (p values) now correctly calculated after making modifications to variable cards.
+
+
 ### 3.5.52 (2017-03-16, not deployed)
 
 #### Visible
