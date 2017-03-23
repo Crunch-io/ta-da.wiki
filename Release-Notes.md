@@ -4,6 +4,16 @@
 
 #### Invisible (the ghost in the machine)
 
+### 3.5.69
+
+#### Visible
+
+- Variable properties for some categorical arrays had a vast field of blank screen, which is now properly filled in with properties.
+- Three-way tables with “tabs” containing missing categories followed by valid ones showed the wrong data for the latter tabs; now the correctly skip the missing one and show the right thing.
+- The dataset search service in the web app was made more configurable thanks to a contribution from the YouGov Profiles team.
+
+#### Invisible (the ghost in the machine)
+
 ### 3.5.56 (2017-03-17, deployed)
 
 #### Visible
