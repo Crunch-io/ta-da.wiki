@@ -14,6 +14,22 @@
 
 #### Invisible (the ghost in the machine)
 
+### 3.5.63 (2017-03-21)
+
+- Some weight variables were being rejected based on unexpected characters in the name. This has been fixed. Weight variables are now free to express their individuality as they please.
+
+### 3.5.60 (2017-03-20)
+
+- The option "viewers can share" for dataset sharing has been relocated to the Permissions preferences view. All dataset sharing preferences are gathered together in one place for easy access.
+
+### 3.5.59 (2017-03-20)
+
+- Added an admin tool to clone a dataset to our API
+
+### 3.5.58 (2017-03-20)
+
+- Reverting a dataset no longer potentially causes duplicated data
+
 ### 3.5.56 (2017-03-17, deployed)
 
 #### Visible
