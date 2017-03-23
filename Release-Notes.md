@@ -4,6 +4,18 @@
 
 #### Invisible (the ghost in the machine)
 
+### 3.5.72
+
+#### Visible
+
+- Added API documentation for new public CrunchBox endpoints
+
+### 3.5.71
+
+#### Invisible (the ghost in the machine)
+
+- Variables created with a single value have learned to respect exclusion filters.
+
 ### 3.5.69
 
 #### Visible
