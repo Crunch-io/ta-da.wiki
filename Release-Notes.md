@@ -14,6 +14,15 @@
 
 #### Invisible (the ghost in the machine)
 
+### 3.5.68 (2017-03-22)
+
+- The CrunchBox share icon has been beefed up to be easily spotted and more clickable than ever.
+
+### 3.5.66 (2017-03-22)
+
+#### Invisible (the ghost in the machine)
+- Dataset search has been given some configuration options for those of you who like pushing all the buttons and turning all the knobs.
+
 ### 3.5.63 (2017-03-21)
 
 - Some weight variables were being rejected based on unexpected characters in the name. This has been fixed. Weight variables are now free to express their individuality as they please.
