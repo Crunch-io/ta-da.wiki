@@ -5,7 +5,7 @@
 #### Invisible (the ghost in the machine)
 - The profiles team will now be able to define custom icons for the deck.
 
-### 3.5.78 (unreleased)
+### 3.5.78 
 
 #### Visible
 - Tab books will now respect the columns you hid in the corresponding multitable. After all you went to the trouble to hide them.
