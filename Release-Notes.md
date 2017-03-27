@@ -8,7 +8,7 @@
 ### 3.5.78 
 
 #### Visible
-- Tab books will now respect the columns you hid in the corresponding multitable. After all you went to the trouble to hide them.
+- Tab books will now respect the columns you hid in the corresponding multitable. After all, you went to the trouble to hide them.
 - Tab books now include an unweighted base size row, a frequently requested addition to this feature.
 
 #### Invisible (the ghost in the machine)
