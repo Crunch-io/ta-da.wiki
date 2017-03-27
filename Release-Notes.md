@@ -1,6 +1,15 @@
-### 3.5.x (unreleased)
+### 3.5.79 (unreleased)
 
 #### Visible
+
+#### Invisible (the ghost in the machine)
+- The profiles team will now be able to define custom icons for the deck.
+
+### 3.5.78 (unreleased)
+
+#### Visible
+- Tab books will now respect the columns you hid in the corresponding multitable. After all you went to the trouble to hide them.
+- Tab books now include an unweighted base size row, a frequently requested addition to this feature.
 
 #### Invisible (the ghost in the machine)
 
