@@ -1,4 +1,15 @@
-### 3.5.79 (unreleased)
+### 3.5.82
+
+#### Invisible (the ghost in the machine)
+- A variety of internal changes to help reduce errors and provide more visibility in search indexing
+
+### 3.5.81
+
+#### Visible
+- First time notebook users will no longer receive a 500 error and need to reload the page
+- More ZZ9 instances are now available to help reduce errors during operations 
+
+### 3.5.79
 
 #### Visible
 
@@ -10,8 +21,6 @@
 #### Visible
 - Tab books will now respect the columns you hid in the corresponding multitable. After all, you went to the trouble to hide them.
 - Tab books now include an unweighted base size row, a frequently requested addition to this feature.
-
-#### Invisible (the ghost in the machine)
 
 ### 3.5.72
 
