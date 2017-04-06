@@ -1,3 +1,9 @@
+### 3.6.0
+#### Visible
+- We have changed the way we cache data on our processing servers so that we can keep more datasets "hot". This should reduce the number of times that we have to fetch data from our long term storage, which can cause long delays in displaying results.
+- Exporting tabbooks with three or more variables will now display the column headers of multiple response variables correctly.
+- Fixed a bug with "sig testing" on a categorical array crossed with another categorical array.
+
 ### 3.5.82
 
 #### Invisible (the ghost in the machine)
