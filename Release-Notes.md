@@ -1,3 +1,8 @@
+### 3.6.11
+
+#### Visible
+- Forking a dataset and changing public multitables and filters in the fork could result in a failure to merge, which it no longer does.
+
 ### 3.6.0
 #### Visible
 - We have changed the way we cache data on our processing servers so that we can keep more datasets "hot". This should reduce the number of times that we have to fetch data from our long term storage, which can cause long delays in displaying results.
