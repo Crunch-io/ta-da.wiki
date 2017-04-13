@@ -1,3 +1,36 @@
+### 3.6.22
+
+#### Visible
+When failing to append a dataset, we now show a somewhat more useful error message.
+
+#### Documentation
+Documented that editing .R files restarts the Shiny app in the crunchy wiki.
+
+### 3.6.21
+
+#### Visible
+The Export dropdown in Multitables is now caught up to other dropdowns in the filter bar, style-wise.
+
+### 3.6.19
+
+#### Visible
+The Append UI got some much needed styling updates and now correctly shows progress and lets the user know when there has been a failure.
+
+### 3.6.18
+
+#### Visible
+The recently added Users tab was showing up for viewers (but when they clicked it, they weren't actually able to open it). 
+
+### 3.6.16
+
+#### Visible
+If you export a tab book with significance testing on, the significance shading will now appear in the Excel spreadsheet as well. What you see is now more closely related to what you get (WYSINMCRTWYG).
+
+### 3.6.15
+
+#### Visible
+When removing a filter, the top half of the 'x' was not clickable. You now have the full icon to click. Also, the icon was replaced with a fully formed 'x-in-circle' so things don't occasionally look one pixel off.
+
 ### 3.6.11
 
 #### Visible
