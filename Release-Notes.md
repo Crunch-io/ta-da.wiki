@@ -1,7 +1,22 @@
+### 3.2.26
+
+#### Visible
+The import dataset interface is one of the oldest parts of the Crunch interface and was a bit behind the times in terms of styling. It's been given a makeover and put into a nice sliding panel to more closely fit our style.
+
+### 3.6.25
+
+#### Visible
+When making an append in R, it is now supported to append only a subset of variables.
+
+### 3.6.23
+
+#### Visible
+Once you could drag search results to the workspace to make analyses, filters, etc. Then that capability went away. We are pleased to announce it has returned.
+
 ### 3.6.22
 
 #### Visible
-When failing to append a dataset, we now show a somewhat more useful error message.
+When failing to append a dataset, we now show a more useful error message.
 
 #### Documentation
 Documented that editing .R files restarts the Shiny app in the crunchy wiki.
