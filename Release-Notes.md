@@ -1,4 +1,90 @@
-### 3.2.26
+### 3.6.51
+#### Visible
+In the project list, the + at the bottom is now in a button instead of just kind of floating around lonely.
+
+### 3.6.49
+
+#### Visible
+Variable properties now use updated Personal/Shared terminology instead of Public/Private.  
+
+Tables were losing alignment when the number of decimal places were changed. Now they don't.
+
+### 3.6.48
+
+#### Visible
+When row percentaging, exported tabbook bottom row is now labeled "All" instead of "N" since it contains both counts and percentages.
+
+### 3.6.45
+
+#### Visible
+We're now showing the pointer cursor in browsers that don't support grab *cough*IE*cough.  
+
+Cleaned up the user settings panel.
+
+### 3.6.43
+
+#### Visible
+Text variables now can create a "sentiment" analysis variable that automatically classifies responses into Positive/Negative/Neutral. Feature flagged for the time being.
+
+### 3.6.41
+
+#### Visible
+Renaming a deck now immediately updates the deck dropdown with the new name.
+
+#### Invisible
+Numerous improvements to internal error reporting. You may not see them, but it makes it easier for us to spot problems and fix them before they affect anyone.
+
+### 3.6.40
+
+#### Invisible
+On append some derived variables were getting treated as (and in fact converted to) not derived, meaning they weren't updating correctly. This behavior is now fixed.
+
+### 3.6.39
+
+#### Visible
+Filter and weight builders now respect the decimal-places display setting.
+
+#### Documentation
+Documented the updated Users/Permissions interfaces.
+
+### 3.6.37
+
+#### Visible
+Tab books now available for all users.  
+When exporting a single multitable, weighted counts are now rounded to nearest integer.
+
+### 3.6.36
+
+#### Invisible
+The timeout for appends was sometimes being set too low. Since large appends can take a long time, we now make sure to wait an appropriate amount of time.
+
+### 3.6.33
+
+#### Visible
+Fixed the layout on the account management interface.
+
+#### Invisible
+Updated superadmin interface to fix deck copying and to improve the diagnose function.
+
+### 3.6.29
+
+#### Invisible
+As much as we'd like to live in a world where there are no errors, sometimes there are errors. Now we have a centralized place to report and track them.
+
+### 3.6.28
+
+#### Visible
+Fixed an issue that could cause deck exports to be slooooow. Now they are so fast they've probably finished before you read this note.
+
+### 3.6.27
+
+#### Visible
+Long category IDs were not being handled well. Now your categories ID can be as long as you like.
+
+#### Invisible
+Added some tools to help us resolve data issues related to appends.
+
+### 3.6.26
 
 #### Visible
 The import dataset interface is one of the oldest parts of the Crunch interface and was a bit behind the times in terms of styling. It's been given a makeover and put into a nice sliding panel to more closely fit our style.
