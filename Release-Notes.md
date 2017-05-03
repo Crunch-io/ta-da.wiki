@@ -1,3 +1,49 @@
+### 3.6.75
+#### Visible
+When clicking in the 'What's new' notification, the link will now open in a new tab - taking you away from the app didn't seem very friendly.
+
+Clicking the x next to a variable when creating a multitable template now removes the thing you clicked, not just the first variable in the template.
+
+In array variable properties, we now always show unweighted counts and missing categories in subvariables.
+
+Cleanup of editing variable categories.
+
+### 3.6.74
+#### Visible
+Cleanup of the project members panel
+
+If there are no slides in a deck, the button is now disabled.
+
+### 3.6.73
+#### Visible
+All valid/missing/count values on variable cards are now correctly unweighted.
+
+If a user has dashboard_url set, they will see the new dashboard icon at the top of the interface to access that dashboard.
+
+### 3.6.69
+
+#### Visible
+Exporting a single multitable now correctly includes column totals.
+
+### 3.6.68
+#### Visible
+
+Several changes and updates to get ready to start making feature announcements in the app.
+
+### 3.6.67
+
+#### Visible
+Multitable dropzones now are the correct widths and opacity.
+
+### 3.6.62
+
+#### Visible
+Multiple Response variables for which all categories are missing now show empty bars rather than full ones.
+
+### 3.6.60
+#### Visible
+A boatload of work to allow Crunch to handle Multiple Response Variables with different base sizes for the subvariables.
+
 ### 3.6.51
 #### Visible
 In the project list, the + at the bottom is now in a button instead of just kind of floating around lonely.
