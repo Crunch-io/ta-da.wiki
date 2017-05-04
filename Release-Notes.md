@@ -1,3 +1,21 @@
+### 3.6.78
+#### Visible
+Allow decimal controls for variable cards even if counts is selected.
+Also, in datetime variables we were showing decimals on the counts, this has been fixed.
+
+#### Invisible
+Fixed the way access time is transferred on our copy_from api call.
+
+On the backend, our tasks are more easily tracked by dataset.  This gives our developers even moar power.
+
+### 3.6.77
+#### Invisible
+Fixed an authentication bug.
+
+### 3.6.76
+#### Invisible
+Made some fixes to the way we send data to our long-term storage to reduce their throttling.  (This should make datasets load faster system-wide)
+
 ### 3.6.75
 #### Visible
 When clicking in the 'What's new' notification, the link will now open in a new tab - taking you away from the app didn't seem very friendly.
