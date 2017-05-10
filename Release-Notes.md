@@ -1,3 +1,7 @@
+### 3.6.92
+#### Visible
+Now is possible to introduce branding colors and minimum base size when building a crunchbox.
+
 ### 3.6.78
 #### Visible
 Allow decimal controls for variable cards even if counts is selected.
