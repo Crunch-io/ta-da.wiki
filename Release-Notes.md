@@ -1,6 +1,17 @@
+### 3.6.94
+#### Visible
+Fixed Notebooks link URL.
+
+Now when searching the result's not found message is not visible for a second or two before showing results.
+
+
 ### 3.6.92
 #### Visible
 Now is possible to introduce branding colors and minimum base size when building a crunchbox.
+
+### 3.6.91
+#### Visible
+Project list no longer overlaps the add button.
 
 ### 3.6.78
 #### Visible
