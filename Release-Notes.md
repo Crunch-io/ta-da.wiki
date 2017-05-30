@@ -5,7 +5,7 @@
 2. Reusable (Crunch) data visualization components
 
 #### Invisible
-1. Various Bug fixes (edited)
+1. Various Bug fixes
 
 ### 3.6.94
 #### Visible
