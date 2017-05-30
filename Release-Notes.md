@@ -1,3 +1,12 @@
+### 3.7.20
+#### Visible
+
+1. New histograms implementation
+2. Reusable (Crunch) data visualization components
+
+#### Invisible
+1. Various Bug fixes (edited)
+
 ### 3.6.94
 #### Visible
 Fixed Notebooks link URL.
