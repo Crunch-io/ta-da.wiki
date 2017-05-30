@@ -1,7 +1,7 @@
 ### 3.7.21
 #### Visible
 
-1. Fixed long Weight list issue.
+Fixed long Weight list issue.
 
 ### 3.7.20
 #### Visible
